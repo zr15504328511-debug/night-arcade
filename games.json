@@ -1,69 +1,14 @@
 [
  {
-  "slug": "backrooms",
-  "title": "The Backrooms",
-  "titleZh": "后室",
-  "blurb": "在荧光灯下探索迷宫，寻找电池和线索，避开追逐你的怪物。",
-  "genre": "探索",
-  "orientation": "any",
-  "controls": "用 WASD 移动，点击场景后移动鼠标转向，E 互动；触屏用摇杆和按钮。",
-  "status": "playable",
-  "cover": "games/backrooms/cover.png"
- },
- {
-  "slug": "beat-music",
-  "title": "Pulse Field",
-  "titleZh": "节拍点阵",
-  "blurb": "让点阵随五种曲风起伏，拖动聚光灯，照亮藏在声浪里的字样。",
-  "genre": "音乐",
-  "orientation": "any",
-  "controls": "点 Create 开始，拖动光点并点选曲风，空格可暂停或继续音乐。",
-  "status": "playable",
-  "cover": "games/beat-music/cover.png"
- },
- {
-  "slug": "camera-challenge",
-  "title": "Camera Challenge",
-  "titleZh": "镜头挑战",
-  "blurb": "从追光、定格和自由构图中挑选任务，用镜头或样片完成拍摄并收藏。",
-  "genre": "休闲",
+  "slug": "sky-rush",
+  "title": "Sky Rush",
+  "titleZh": "火箭冲天",
+  "blurb": "把火箭推上发射台，空中加速采集材料，落地升级引擎挑战更高纪录。",
+  "genre": "模拟",
   "orientation": "portrait",
-  "controls": "选择赛道，按提示拖动取景框或把握快门时机，完成照片会收入本地相册。",
+  "controls": "用摇杆或 WASD 把火箭推上发射台，飞行时左右移向收集物，点加速或按空格冲刺。",
   "status": "playable",
-  "cover": "games/camera-challenge/cover.png"
- },
- {
-  "slug": "claw-machine",
-  "title": "Claw Machine",
-  "titleZh": "绒偶抓抓机",
-  "blurb": "左右移动抓爪对准绒偶，摇晃机箱翻出底层玩偶，集齐七种小动物。",
-  "genre": "休闲",
-  "orientation": "portrait",
-  "controls": "按左右箭头移动，点 GRAB 或按空格抓取，点 SHAKE 或按 S 摇晃。",
-  "status": "playable",
-  "cover": "games/claw-machine/cover.png"
- },
- {
-  "slug": "deep-dive-fishing",
-  "title": "Deep Dive Fishing",
-  "titleZh": "潜水捞鱼",
-  "blurb": "训练肺活量后跃入海中，追着鱼群下潜，再把收获带回甲板鱼缸。",
-  "genre": "休闲",
-  "orientation": "portrait",
-  "controls": "点击 Train 训练、Dive 下潜，用摇杆或方向键追鱼，点击 Surface 上浮。",
-  "status": "playable",
-  "cover": "games/deep-dive-fishing/cover.png"
- },
- {
-  "slug": "dig-down",
-  "title": "Dig Down",
-  "titleZh": "一直向下挖",
-  "blurb": "点碎岩层赚取金币，招募矿工、锻造矿镐，一层层挖向行星深处。",
-  "genre": "休闲",
-  "orientation": "portrait",
-  "controls": "点击矿块开采，从下方菜单招募矿工、升级装备或查看矿场。",
-  "status": "playable",
-  "cover": "games/dig-down/cover.png"
+  "cover": "assets/covers/sky-rush.webp"
  },
  {
   "slug": "gloop-quest",
@@ -74,117 +19,18 @@
   "orientation": "any",
   "controls": "用摇杆或 WASD 移动，长按跳跃键或空格蓄力，E 分裂，R 合并，Q 切换元素。",
   "status": "playable",
-  "cover": "games/gloop-quest/cover.png"
+  "cover": "assets/covers/gloop-quest.webp"
  },
  {
-  "slug": "happy-downstairs",
-  "title": "Happy Downstairs",
-  "titleZh": "欢乐下楼梯",
-  "blurb": "在美食广场走近食物吃胖身体，再沿螺旋楼梯翻滚，挑战最远距离。",
-  "genre": "动作",
-  "orientation": "portrait",
-  "controls": "摇杆或 WASD 移动进食，蓄满半格体重后点 ROLL，滑行中点按跳跃。",
-  "status": "playable",
-  "cover": "games/happy-downstairs/cover.png"
- },
- {
-  "slug": "io-arena",
-  "title": "Epoch Arena",
-  "titleZh": "进化竞技场",
-  "blurb": "从一颗小细胞出发，和三个电脑对手争食、抢水塘、圈地并驾驶坦克。",
-  "genre": "动作",
-  "orientation": "portrait",
-  "controls": "滑动挖开石碑，按提示拖动角色、松手弹跳或圈地，坦克会自动开火。",
-  "status": "playable",
-  "cover": "games/io-arena/cover.png"
- },
- {
-  "slug": "mushroom-camera",
-  "title": "Mushroom Camera",
-  "titleZh": "蘑菇相机",
-  "blurb": "转动蘑菇相机的随机滤镜，拖动取景画面改变效果并拍下照片。",
-  "genre": "体验",
-  "orientation": "portrait",
-  "controls": "点交叉箭头换滤镜，拖动取景器调整效果，按蘑菇快门拍照。",
-  "status": "playable",
-  "cover": "games/mushroom-camera/cover.png"
- },
- {
-  "slug": "pig-wash",
-  "title": "Pig Wash",
-  "titleZh": "给小猪洗澡",
-  "blurb": "拖动喷嘴冲去小猪身上的泥巴，转动身体，把藏起来的泥点也洗净。",
+  "slug": "dig-down",
+  "title": "Dig Down",
+  "titleZh": "一直向下挖",
+  "blurb": "点碎岩层赚取金币，招募矿工、锻造矿镐，一层层挖向行星深处。",
   "genre": "休闲",
   "orientation": "portrait",
-  "controls": "按住喷嘴拖到泥点上冲洗，在空处拖动以旋转小猪，洗净可换下一只。",
+  "controls": "点击矿块开采，从下方菜单招募矿工、升级装备或查看矿场。",
   "status": "playable",
-  "cover": "games/pig-wash/cover.png"
- },
- {
-  "slug": "pinball-3d",
-  "title": "Orbit Pinball",
-  "titleZh": "轨道弹球",
-  "blurb": "拉动发射杆，让钢珠撞上太空球台的弹柱，再用双挡板救球刷分。",
-  "genre": "动作",
-  "orientation": "portrait",
-  "controls": "按住台面或空格蓄力，松开发球；点左右半屏或方向键挥动挡板。",
-  "status": "playable",
-  "cover": "games/pinball-3d/cover.png"
- },
- {
-  "slug": "poop-hero",
-  "title": "Poop Hero",
-  "titleZh": "大便超人",
-  "blurb": "在小星球上吸饱便便当燃料，喷射升空躲开障碍，瞄准靶心降落。",
-  "genre": "动作",
-  "orientation": "portrait",
-  "controls": "用摇杆或 WASD 移动，Shift 冲刺；蓄满一半后按空格起飞，空中按住空格喷射。",
-  "status": "playable",
-  "cover": "games/poop-hero/cover.png"
- },
- {
-  "slug": "reel-raiders",
-  "title": "Reel Raiders",
-  "titleZh": "怒海狂捞",
-  "blurb": "驾船驶向不同海域，从潜艇发射机械爪捕鱼，回港卖鱼升级舰船。",
-  "genre": "冒险",
-  "orientation": "portrait",
-  "controls": "摇杆或 WASD 驾船，离港减速后点 Dive，水下点按鱼的位置发射机械爪。",
-  "status": "playable",
-  "cover": "games/reel-raiders/cover.png"
- },
- {
-  "slug": "sketchbike-garage",
-  "title": "Sketchbike Garage",
-  "titleZh": "描线修车铺",
-  "blurb": "长按骑车穿过山路，摔车后与电脑搭档沿轮廓描出零件修好摩托。",
-  "genre": "休闲",
-  "orientation": "portrait",
-  "controls": "长按画面骑车，进修车铺后在自己的画板上沿零件轮廓拖动描线。",
-  "status": "playable",
-  "cover": "games/sketchbike-garage/cover.png"
- },
- {
-  "slug": "sky-bounce",
-  "title": "Sky Bounce",
-  "titleZh": "蹦床上天",
-  "blurb": "踩着蹦床越弹越高，在空中翻滚接金币，升级弹力跃上更高的中转床。",
-  "genre": "休闲",
-  "orientation": "portrait",
-  "controls": "左右滑动或按 A、D 调整落点，按住特技按钮或数字 1 翻滚，落床前松开。",
-  "status": "playable",
-  "cover": "games/sky-bounce/cover.png"
- },
- {
-  "slug": "sky-rush",
-  "title": "Sky Rush",
-  "titleZh": "火箭冲天",
-  "blurb": "把火箭推上发射台，空中加速采集材料，落地升级引擎挑战更高纪录。",
-  "genre": "模拟",
-  "orientation": "portrait",
-  "controls": "用摇杆或 WASD 把火箭推上发射台，飞行时左右移向收集物，点加速或按空格冲刺。",
-  "status": "playable",
-  "cover": "games/sky-rush/cover.png"
+  "cover": "assets/covers/dig-down.webp"
  },
  {
   "slug": "sling-club",
@@ -195,7 +41,51 @@
   "orientation": "portrait",
   "controls": "向下拖动再松手或按住空格蓄力发车，用左右方向键、A/D 或滑动转向。",
   "status": "playable",
-  "cover": "games/sling-club/cover.png"
+  "cover": "assets/covers/sling-club.webp"
+ },
+ {
+  "slug": "poop-hero",
+  "title": "Poop Hero",
+  "titleZh": "大便超人",
+  "blurb": "在小星球上吸饱便便当燃料，喷射升空躲开障碍，瞄准靶心降落。",
+  "genre": "动作",
+  "orientation": "portrait",
+  "controls": "用摇杆或 WASD 移动，Shift 冲刺；蓄满一半后按空格起飞，空中按住空格喷射。",
+  "status": "playable",
+  "cover": "assets/covers/poop-hero.webp"
+ },
+ {
+  "slug": "sky-bounce",
+  "title": "Sky Bounce",
+  "titleZh": "蹦床上天",
+  "blurb": "踩着蹦床越弹越高，在空中翻滚接金币，升级弹力跃上更高的中转床。",
+  "genre": "休闲",
+  "orientation": "portrait",
+  "controls": "左右滑动或按 A、D 调整落点，按住特技按钮或数字 1 翻滚，落床前松开。",
+  "status": "playable",
+  "cover": "assets/covers/sky-bounce.webp"
+ },
+ {
+  "slug": "reel-raiders",
+  "title": "Reel Raiders",
+  "titleZh": "怒海狂捞",
+  "blurb": "驾船驶向不同海域，从潜艇发射机械爪捕鱼，回港卖鱼升级舰船。",
+  "genre": "冒险",
+  "orientation": "portrait",
+  "controls": "摇杆或 WASD 驾船，离港减速后点 Dive，水下点按鱼的位置发射机械爪。",
+  "status": "playable",
+  "cover": "assets/covers/reel-raiders.webp"
+ },
+ {
+  "slug": "turbo-snail",
+  "title": "Turbo Snail",
+  "titleZh": "极速蜗牛",
+  "blurb": "操控蜗牛在立体乐园翻滚腾空做特技，再去赛道参加杯赛、周赛或自由赛，与电脑车手比拼速度，攒金币升级改装。",
+  "genre": "竞速",
+  "orientation": "portrait",
+  "controls": "摇杆或方向键/WASD 转向移动，空格跳跃，Shift 漂移，E 加速，R 使用道具。",
+  "status": "playable",
+  "cover": "assets/covers/turbo-snail.webp"
  },
  {
   "slug": "sling-smash",
@@ -206,7 +96,117 @@
   "orientation": "portrait",
   "controls": "拖动摇杆移动，点击锻炼；登上弹弓后向下拖动并松手发射。",
   "status": "playable",
-  "cover": "games/sling-smash/cover.png"
+  "cover": "assets/covers/sling-smash.webp"
+ },
+ {
+  "slug": "happy-downstairs",
+  "title": "Happy Downstairs",
+  "titleZh": "欢乐下楼梯",
+  "blurb": "在美食广场走近食物吃胖身体，再沿螺旋楼梯翻滚，挑战最远距离。",
+  "genre": "动作",
+  "orientation": "portrait",
+  "controls": "摇杆或 WASD 移动进食，蓄满半格体重后点 ROLL，滑行中点按跳跃。",
+  "status": "playable",
+  "cover": "assets/covers/happy-downstairs.webp"
+ },
+ {
+  "slug": "backrooms",
+  "title": "The Backrooms",
+  "titleZh": "后室",
+  "blurb": "在荧光灯下探索迷宫，寻找电池和线索，避开追逐你的怪物。",
+  "genre": "探索",
+  "orientation": "any",
+  "controls": "用 WASD 移动，点击场景后移动鼠标转向，E 互动；触屏用摇杆和按钮。",
+  "status": "playable",
+  "cover": "assets/covers/backrooms.webp"
+ },
+ {
+  "slug": "beat-music",
+  "title": "Pulse Field",
+  "titleZh": "节拍点阵",
+  "blurb": "让点阵随五种曲风起伏，拖动聚光灯，照亮藏在声浪里的字样。",
+  "genre": "音乐",
+  "orientation": "any",
+  "controls": "点 Create 开始，拖动光点并点选曲风，空格可暂停或继续音乐。",
+  "status": "playable",
+  "cover": "assets/covers/beat-music.webp"
+ },
+ {
+  "slug": "camera-challenge",
+  "title": "Camera Challenge",
+  "titleZh": "镜头挑战",
+  "blurb": "从追光、定格和自由构图中挑选任务，用镜头或样片完成拍摄并收藏。",
+  "genre": "休闲",
+  "orientation": "portrait",
+  "controls": "选择赛道，按提示拖动取景框或把握快门时机，完成照片会收入本地相册。",
+  "status": "playable",
+  "cover": "assets/covers/camera-challenge.webp"
+ },
+ {
+  "slug": "claw-machine",
+  "title": "Claw Machine",
+  "titleZh": "绒偶抓抓机",
+  "blurb": "左右移动抓爪对准绒偶，摇晃机箱翻出底层玩偶，集齐七种小动物。",
+  "genre": "休闲",
+  "orientation": "portrait",
+  "controls": "按左右箭头移动，点 GRAB 或按空格抓取，点 SHAKE 或按 S 摇晃。",
+  "status": "playable",
+  "cover": "assets/covers/claw-machine.webp"
+ },
+ {
+  "slug": "deep-dive-fishing",
+  "title": "Deep Dive Fishing",
+  "titleZh": "潜水捞鱼",
+  "blurb": "训练肺活量后跃入海中，追着鱼群下潜，再把收获带回甲板鱼缸。",
+  "genre": "休闲",
+  "orientation": "portrait",
+  "controls": "点击 Train 训练、Dive 下潜，用摇杆或方向键追鱼，点击 Surface 上浮。",
+  "status": "playable",
+  "cover": "assets/covers/deep-dive-fishing.webp"
+ },
+ {
+  "slug": "io-arena",
+  "title": "Epoch Arena",
+  "titleZh": "进化竞技场",
+  "blurb": "从一颗小细胞出发，和三个电脑对手争食、抢水塘、圈地并驾驶坦克。",
+  "genre": "动作",
+  "orientation": "portrait",
+  "controls": "滑动挖开石碑，按提示拖动角色、松手弹跳或圈地，坦克会自动开火。",
+  "status": "playable",
+  "cover": "assets/covers/io-arena.webp"
+ },
+ {
+  "slug": "mushroom-camera",
+  "title": "Mushroom Camera",
+  "titleZh": "蘑菇相机",
+  "blurb": "转动蘑菇相机的随机滤镜，拖动取景画面改变效果并拍下照片。",
+  "genre": "体验",
+  "orientation": "portrait",
+  "controls": "点交叉箭头换滤镜，拖动取景器调整效果，按蘑菇快门拍照。",
+  "status": "playable",
+  "cover": "assets/covers/mushroom-camera.webp"
+ },
+ {
+  "slug": "pig-wash",
+  "title": "Pig Wash",
+  "titleZh": "给小猪洗澡",
+  "blurb": "拖动喷嘴冲去小猪身上的泥巴，转动身体，把藏起来的泥点也洗净。",
+  "genre": "休闲",
+  "orientation": "portrait",
+  "controls": "按住喷嘴拖到泥点上冲洗，在空处拖动以旋转小猪，洗净可换下一只。",
+  "status": "playable",
+  "cover": "assets/covers/pig-wash.webp"
+ },
+ {
+  "slug": "sketchbike-garage",
+  "title": "Sketchbike Garage",
+  "titleZh": "描线修车铺",
+  "blurb": "长按骑车穿过山路，摔车后与电脑搭档沿轮廓描出零件修好摩托。",
+  "genre": "休闲",
+  "orientation": "portrait",
+  "controls": "长按画面骑车，进修车铺后在自己的画板上沿零件轮廓拖动描线。",
+  "status": "playable",
+  "cover": "assets/covers/sketchbike-garage.webp"
  },
  {
   "slug": "triple-pinball",
@@ -217,18 +217,7 @@
   "orientation": "portrait",
   "controls": "按住空格再松开发球，用左右方向键拨动挡板，也可按住和点按屏幕两侧。",
   "status": "playable",
-  "cover": "games/triple-pinball/cover.png"
- },
- {
-  "slug": "turbo-snail",
-  "title": "Turbo Snail",
-  "titleZh": "极速蜗牛",
-  "blurb": "操控蜗牛在立体乐园翻滚腾空，也能切换赛道，与电脑车手比拼速度。",
-  "genre": "竞速",
-  "orientation": "portrait",
-  "controls": "摇杆或方向键转向移动，空格跳跃，按住 Shift 滚壳，E 键加速。",
-  "status": "playable",
-  "cover": "games/turbo-snail/cover.png"
+  "cover": "assets/covers/triple-pinball.webp"
  },
  {
   "slug": "two-poor-fish",
@@ -239,28 +228,6 @@
   "orientation": "portrait",
   "controls": "摇晃手机、按住画面或长按空格注水，左右拖动或倾斜手机改变水流。",
   "status": "playable",
-  "cover": "games/two-poor-fish/cover.png"
- },
- {
-  "slug": "forest-atlas",
-  "title": "Forest Atlas",
-  "titleZh": "林间一隅",
-  "blurb": "环绕林间小岛，把镜头移近池塘和树荫，观察雄鹿、狐狸与野兔。",
-  "genre": "体验",
-  "orientation": "any",
-  "controls": "拖动旋转，滚轮或双指缩放，按钮可暂停动物、切换环绕和复位。",
-  "status": "demo",
-  "cover": "games/forest-atlas/cover.png"
- },
- {
-  "slug": "vessel-voyage",
-  "title": "Vessel Voyage",
-  "titleZh": "血管漫游",
-  "blurb": "跟随一枚红细胞穿过弯曲的血管，在流动的细胞之间调整位置。",
-  "genre": "体验",
-  "orientation": "landscape",
-  "controls": "用方向键、WASD 或拖动调整位置，空格暂停，R 从头漫游。",
-  "status": "demo",
-  "cover": "games/vessel-voyage/cover.png"
+  "cover": "assets/covers/two-poor-fish.webp"
  }
 ]

@@ -1,4 +1,4 @@
-/* 深潜捞鱼 UI —— 竖屏 2:3 画框，所有尺寸以 --u（画框宽度的 1%）为单位 */
+
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; height: 100%; background: #0a1220; overflow: hidden; user-select: none; -webkit-user-select: none; touch-action: none; }
 body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif; color: #fff; }
@@ -11,12 +11,12 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 #labels, #fx, #ui { position: absolute; inset: 0; pointer-events: none; }
 #ui > * { pointer-events: auto; }
 
-/* 通用描边字 */
+
 .ol { text-shadow: 0 calc(var(--u)*.25) 0 #1b2a44, calc(var(--u)*.2) 0 0 #1b2a44, calc(var(--u)*-.2) 0 0 #1b2a44, 0 calc(var(--u)*-.2) 0 #1b2a44, 0 calc(var(--u)*.45) calc(var(--u)*.6) #0006; }
 .num { font-variant-numeric: tabular-nums; font-weight: 900; letter-spacing: .02em; }
 .pix { image-rendering: pixelated; }
 
-/* ───────── 加载 ───────── */
+
 #loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(var(--u)*2);
   background: linear-gradient(#2a9ee6, #0b4f8f 60%, #071d3a); z-index: 50; transition: opacity .5s; }
 #loading.hide { opacity: 0; pointer-events: none; }
@@ -26,7 +26,7 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .load-bar i { display: block; height: 100%; width: 5%; border-radius: 99px; background: linear-gradient(90deg, #6ff0ff, #ffe66f); transition: width .3s; }
 .load-tip { font-size: calc(var(--u)*3); opacity: .85; }
 
-/* ───────── 顶部（无底板） ───────── */
+
 .top-panel { position: absolute; left: calc(var(--u)*3); right: calc(var(--u)*3); top: calc(var(--u)*3); pointer-events: none; }
 .top-panel button { pointer-events: auto; }
 .tp-row { display: flex; align-items: center; gap: calc(var(--u)*1.6); }
@@ -55,7 +55,7 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .lv-bar b { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: calc(var(--u)*2.6); font-weight: 900; }
 .np-lung { display: inline-block; width: calc(var(--u)*6); height: calc(var(--u)*6); background-repeat: no-repeat; image-rendering: pixelated; vertical-align: middle; }
 
-/* ───────── 左侧按钮列 ───────── */
+
 .side-col { position: absolute; left: calc(var(--u)*4); top: calc(var(--u)*31); display: flex; flex-direction: column; gap: calc(var(--u)*2.4); }
 .sq-btn { width: calc(var(--u)*15); height: calc(var(--u)*14.6); border-radius: calc(var(--u)*3); border: 0; cursor: pointer; position: relative;
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(var(--u)*.4);
@@ -73,7 +73,7 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .c-pink { background: linear-gradient(#ffb0d0, #e8608f); }
 .c-red { background: linear-gradient(#ff9a7a, #e8483a); }
 
-/* ───────── 右侧实时下潜深度尺 ───────── */
+
 .live-meter { position: absolute; right: calc(var(--u)*3.5); top: calc(var(--u)*29); width: calc(var(--u)*20); height: calc(var(--u)*72); pointer-events: none; }
 .lm-title { position: absolute; right: 0; top: 0; padding: calc(var(--u)*.8) 0; background: none; font-size: calc(var(--u)*2.8); font-weight: 900; letter-spacing: .05em; white-space: nowrap; }
 .lm-track { position: absolute; right: calc(var(--u)*5.4); top: calc(var(--u)*7); bottom: 0; width: calc(var(--u)*1.4); border-radius: 99px;
@@ -84,13 +84,13 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .lm-dot.me { width: calc(var(--u)*5.6); height: calc(var(--u)*5.6); z-index: 2; }
 .lm-best { position: absolute; right: calc(var(--u)*3.6); width: calc(var(--u)*5.6); height: calc(var(--u)*.6); background: #ffd040; border-radius: 99px; box-shadow: 0 0 calc(var(--u)*1) #ffd040; }
 
-/* ───────── 摇杆 ───────── */
+
 .joy { position: absolute; left: calc(var(--u)*5); bottom: calc(var(--u)*6); width: calc(var(--u)*30); height: calc(var(--u)*30); border-radius: 50%;
   background: radial-gradient(#ffffff10, #ffffff30 70%, #ffffff50 71%, #ffffff20 75%, transparent 76%); touch-action: none; }
 .joy-knob { position: absolute; left: 50%; top: 50%; width: calc(var(--u)*12.5); height: calc(var(--u)*12.5); margin: calc(var(--u)*-6.25) 0 0 calc(var(--u)*-6.25); border-radius: 50%;
   background: radial-gradient(circle at 40% 35%, #fff, #e4ecf4); box-shadow: 0 calc(var(--u)*.8) calc(var(--u)*1.6) #0004; display: flex; align-items: center; justify-content: center; color: #8aa0b8; font-size: calc(var(--u)*6); pointer-events: none; }
 
-/* ───────── 右下大按钮 ───────── */
+
 .act-row { position: absolute; right: calc(var(--u)*4); bottom: calc(var(--u)*8); display: flex; gap: calc(var(--u)*3); align-items: flex-end; }
 .big-btn { width: calc(var(--u)*21); height: calc(var(--u)*19.5); border-radius: calc(var(--u)*3.6); border: 0; cursor: pointer; color: #fff; font-weight: 900; font-size: calc(var(--u)*4.6);
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(var(--u)*.6); position: relative;
@@ -102,7 +102,7 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 @keyframes pulse { 50% { transform: scale(1.07); filter: brightness(1.2); } }
 .ctx-btn { position: absolute; left: calc(var(--u)*13); bottom: calc(var(--u)*40); width: calc(var(--u)*16); height: calc(var(--u)*15); }
 
-/* ───────── 下潜 HUD ───────── */
+
 .dive-top { position: absolute; left: calc(var(--u)*4); right: calc(var(--u)*4); top: calc(var(--u)*4); display: flex; flex-direction: column; gap: calc(var(--u)*1.6); pointer-events: none; }
 .depth-big { text-align: center; font-size: calc(var(--u)*11); line-height: 1; color: #fff; }
 .depth-big small { font-size: calc(var(--u)*5); margin-left: calc(var(--u)*1); }
@@ -118,7 +118,7 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .bag-pill img { width: calc(var(--u)*5.6); height: calc(var(--u)*5.6); }
 .bag-pill.full { color: #ffb04f; animation: pulse .7s infinite; }
 
-/* ───────── 世界坐标标签（名牌） ───────── */
+
 .nameplate { position: absolute; transform: translate(-50%, -100%); text-align: center; white-space: nowrap; pointer-events: none; }
 .nameplate .n { font-size: calc(var(--u)*3); font-weight: 900; }
 .nameplate .t { font-size: calc(var(--u)*2.3); font-weight: 900; margin-top: calc(var(--u)*-.2); }
@@ -128,7 +128,7 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .tankplate .n { font-size: calc(var(--u)*2.9); font-weight: 900; }
 .tankplate .t { font-size: calc(var(--u)*2.3); font-weight: 800; color: #ffe27a; }
 .tankplate.mine .n { color: #9dff8a; }
-/* 世界排行大屏幕：HTML 用 matrix3d 贴到 3D 屏幕四面上（固定像素尺寸，由透视矩阵缩放） */
+
 .wb-face { position: absolute; left: 0; top: 0; transform-origin: 0 0; pointer-events: none; box-sizing: border-box; overflow: hidden;
   display: flex; flex-direction: column; padding: 10px 16px 8px; color: #e8f6ff; font-weight: 900; border-radius: 6px;
   background: linear-gradient(#0f2b52, #081830); box-shadow: inset 0 0 0 3px #2a5a8a, inset 0 0 24px #1e6ad055;
@@ -151,7 +151,7 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .wb-foot { font-size: 17px; color: #9fd4ff; text-align: center; padding-top: 4px; border-top: 2px solid #ffffff22; }
 .wb-foot b { color: #5cff8a; }
 
-/* ───────── 飘字 & 横幅 ───────── */
+
 .float { position: absolute; transform: translate(-50%, -50%); font-weight: 900; white-space: nowrap; pointer-events: none; animation: floatUp 1s ease-out forwards; }
 @keyframes floatUp { 0% { opacity: 0; transform: translate(-50%, -30%) scale(.6); } 15% { opacity: 1; transform: translate(-50%, -60%) scale(1.15); } 100% { opacity: 0; transform: translate(-50%, -260%) scale(1); } }
 .banner { position: absolute; left: 50%; top: 35%; transform: translate(-50%, -50%); text-align: center; pointer-events: none; animation: bannerIn 2.2s ease-out forwards; white-space: nowrap; }
@@ -163,13 +163,13 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .combo.pop { animation: comboPop .25s ease-out; }
 @keyframes comboPop { 0% { transform: rotate(-8deg) scale(1.6); } 100% { transform: rotate(-8deg) scale(1); } }
 
-/* 顶部通知条（他人事件、聊天） */
+
 .toasts { position: absolute; left: calc(var(--u)*4); right: calc(var(--u)*4); top: calc(var(--u)*29); display: flex; flex-direction: column; align-items: center; gap: calc(var(--u)*1); pointer-events: none; z-index: 5; }
 .toast { background: #0d224066; padding: calc(var(--u)*1.2) calc(var(--u)*2.6); border-radius: 99px; font-size: calc(var(--u)*2.9); font-weight: 800; box-shadow: inset 0 0 0 calc(var(--u)*.35) #ffffff40; animation: toastIn 4s forwards; max-width: 100%; text-align: center; }
 .toast b { color: #ffe27a; }
 @keyframes toastIn { 0% { opacity: 0; transform: translateY(calc(var(--u)*-2)); } 8%, 85% { opacity: 1; transform: none; } 100% { opacity: 0; } }
 
-/* ───────── 面板（商店、时装、图鉴、排行、聊天、结算） ───────── */
+
 .modal-mask { position: absolute; inset: 0; background: #06142899; display: flex; align-items: flex-end; justify-content: center; z-index: 20; animation: fadeIn .15s; }
 @keyframes fadeIn { from { opacity: 0; } }
 .panel { width: 100%; max-height: 82%; background: linear-gradient(#fdfefe, #e2eef8); color: #23405e; border-radius: calc(var(--u)*5) calc(var(--u)*5) 0 0; padding: calc(var(--u)*4) calc(var(--u)*4) calc(var(--u)*5);
@@ -238,7 +238,7 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .new-tag { background: #ff4f6a; }
 .merge-line { font-size: calc(var(--u)*3); font-weight: 800; background: #fff3c8; border-radius: calc(var(--u)*2); padding: calc(var(--u)*1.2) calc(var(--u)*2); margin-top: calc(var(--u)*1.2); color: #8a5a10; }
 
-/* 鱼缸观赏模式 */
+
 .tank-hud { position: absolute; left: calc(var(--u)*4); right: calc(var(--u)*4); bottom: calc(var(--u)*5); display: flex; flex-direction: column; gap: calc(var(--u)*2); align-items: stretch; pointer-events: none; }
 .tank-hud > * { pointer-events: auto; }
 .tank-info { padding: calc(var(--u)*1) calc(var(--u)*1); text-align: center; }
@@ -252,14 +252,14 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .boardview .nameplate, .boardview .tankplate { display: none !important; }
 .board-hud .tank-btns { justify-content: space-between; }
 
-/* 键盘提示（桌面） */
+
 .keys-hint { position: absolute; left: 50%; bottom: calc(var(--u)*1.2); transform: translateX(-50%); font-size: calc(var(--u)*2.2); opacity: .7; white-space: nowrap; pointer-events: none; font-weight: 700; }
 
 .hidden { display: none !important; }
 
 .rar-dot { display: inline-block; width: calc(var(--u)*2); height: calc(var(--u)*2); border-radius: 50%; margin-right: calc(var(--u)*.6); vertical-align: middle; box-shadow: 0 0 0 calc(var(--u)*.3) #23405e33; }
 
-/* ───────── 无底板 HUD（覆盖上面的按钮样式）：只保留图标和描边文字 ───────── */
+
 #ui .sq-btn, #ui .big-btn, #ui .ctx-btn { background: none !important; box-shadow: none !important; }
 #ui .sq-btn { width: calc(var(--u)*15); height: calc(var(--u)*13) !important; gap: 0; }
 #ui .sq-btn img, #ui .sq-btn > span:first-child { width: calc(var(--u)*10); height: calc(var(--u)*10); filter: drop-shadow(0 calc(var(--u)*.5) calc(var(--u)*.4) #000a); transition: transform .1s; }
@@ -279,7 +279,7 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .lv-bar { height: calc(var(--u)*3.4) !important; }
 .sq-btn .badge { right: calc(var(--u)*1.5) !important; top: 0 !important; }
 
-/* ───────── 第 3 轮：捕获卡片、纯金金币、鱼缸观赏、鱼包升级、图鉴 4 形态 ───────── */
+
 .dive-sub { display: flex; justify-content: center; gap: calc(var(--u)*2); min-height: calc(var(--u)*5); }
 .gold-pill { display: flex; align-items: center; gap: calc(var(--u)*.8); font-size: calc(var(--u)*4); font-weight: 900; color: #ffd23a; }
 .gold-pill img { width: calc(var(--u)*5); height: calc(var(--u)*5); }
@@ -302,7 +302,7 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .catch-card .cc-count.pop { animation: ccCount .2s ease-out; }
 @keyframes ccCount { from { transform: scale(1.7); } }
 
-/* 鱼缸观赏：顶部一行信息 + 金币，底部两个小按钮，提示几秒后淡出 */
+
 .tank-hud { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; padding: calc(var(--u)*3) calc(var(--u)*3) calc(var(--u)*3.5); pointer-events: none; }
 .tank-top { display: flex; align-items: flex-start; justify-content: space-between; gap: calc(var(--u)*2); }
 .tank-info { text-align: left !important; padding: 0 !important; }
@@ -320,7 +320,7 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 #ui .tank-btns .sq-btn { width: calc(var(--u)*14); height: calc(var(--u)*13) !important; }
 #ui .tank-btns .sq-btn img, #ui .tank-btns .sq-btn > span:first-child { width: calc(var(--u)*8.5); height: calc(var(--u)*8.5); }
 
-/* 商店：鱼包升级 */
+
 .bag-hero { display: flex; align-items: center; gap: calc(var(--u)*3); background: #fff; border-radius: calc(var(--u)*3); padding: calc(var(--u)*2.4); box-shadow: 0 calc(var(--u)*.6) 0 #c6d8e8; margin-bottom: calc(var(--u)*2.4); }
 .thumb.big, .bag-hero .thumb { width: calc(var(--u)*24); height: calc(var(--u)*24); border-radius: calc(var(--u)*2.4); background: radial-gradient(#3a8ad0, #164a80); flex: none; display: flex; align-items: center; justify-content: center; overflow: hidden; font-size: calc(var(--u)*10); }
 .bag-hero .thumb img { width: 100%; height: 100%; image-rendering: pixelated; }
@@ -337,7 +337,7 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .card .thumb.wide { width: 100%; height: calc(var(--u)*20); }
 .card .thumb.wide img { object-fit: cover; }
 
-/* 图鉴：每种 4 个形态一行 */
+
 .grid.g4 { gap: calc(var(--u)*1.4); }
 .book-cell { padding: calc(var(--u)*1) calc(var(--u)*.6) !important; gap: calc(var(--u)*.4) !important; }
 .book-cell .thumb { width: 100% !important; height: calc(var(--u)*13) !important; }
@@ -348,12 +348,12 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .book-cell.goldcell .thumb { background: radial-gradient(#fff3b0, #c8900a); }
 .book-cell.unknown .thumb img { opacity: .9; }
 
-/* 修复：#ui > * 默认可点击（id 选择器优先级高），这些全屏/大面积的展示层必须穿透点击，否则会挡住画布（鱼缸点不出金币） */
+
 #ui > .tank-hud, #ui > .catch-cards, #ui > .toasts, #ui > .dive-top, #ui > .live-meter, #ui > .combo, #ui > .keys-hint, #ui > .top-panel { pointer-events: none; }
 #ui > .tank-hud .tank-btns > button, #ui > .top-panel button { pointer-events: auto; }
 #ui > .tank-hud .tank-top, #ui > .tank-hud .tank-hint, #ui > .tank-hud .tank-btns { pointer-events: none; }
 
-/* ───────── 动作与聊天合并面板 / 停止按钮 ───────── */
+
 .sec-title { font-size: calc(var(--u)*3.2); font-weight: 900; margin: calc(var(--u)*.6) 0 calc(var(--u)*1.2); color: #23405e; }
 .sec-title small { font-size: calc(var(--u)*2.3); color: #6a8aa8; font-weight: 700; margin-left: calc(var(--u)*1); }
 .emote-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(var(--u)*1.4); margin-bottom: calc(var(--u)*2); }
@@ -372,8 +372,8 @@ body { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system
 .stop-btn { pointer-events: auto; border: 0; border-radius: 99px; padding: calc(var(--u)*2) calc(var(--u)*6); font-size: calc(var(--u)*4.4); font-weight: 900; color: #fff; cursor: pointer;
   background: #ff5a5acc; box-shadow: 0 0 0 calc(var(--u)*.5) #fff, 0 calc(var(--u)*.8) 0 #7a1a1a; font-family: inherit; }
 
-/* ───────── 手机适配 ───────── */
-/* 安全区（刘海、灵动岛、底部手势条）：只有全屏模式下 env() 才非 0；HUD 整体缩进到安全区里，画面仍然铺满 */
+
+
 #frame { --sat: env(safe-area-inset-top, 0px); --sab: env(safe-area-inset-bottom, 0px); --sal: env(safe-area-inset-left, 0px); --sar: env(safe-area-inset-right, 0px); --kb: 0px; }
 #ui { top: var(--sat); bottom: var(--sab); left: var(--sal); right: var(--sar); }
 .modal-mask { top: calc(-1 * var(--sat)) !important; bottom: calc(-1 * var(--sab)) !important; left: calc(-1 * var(--sal)) !important; right: calc(-1 * var(--sar)) !important;
@@ -383,19 +383,19 @@ html, body { overscroll-behavior: none; -webkit-touch-callout: none; -webkit-tex
 img { -webkit-user-drag: none; user-select: none; }
 button { font-family: inherit; touch-action: manipulation; }
 .scroll, .chat-log { touch-action: pan-y; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
-/* iOS 输入框字号 < 16px 会在聚焦时自动放大页面 */
+
 .chat-input input { font-size: max(16px, calc(var(--u)*3.4)) !important; user-select: text; -webkit-user-select: text; }
-/* 触屏设备：没有键盘提示；hover 效果只在有鼠标时生效 */
+
 body.touch .keys-hint { display: none !important; }
 @media (hover: none) { #ui .sq-btn:hover img { transform: none; } }
-/* 手机横屏：提示转回竖屏（画面比例保持 2:3 不变） */
+
 #rotate-hint { position: fixed; inset: 0; z-index: 100; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
   background: #0a1220f2; color: #fff; font-weight: 900; font-size: 20px; text-align: center; }
 #rotate-hint .ph { font-size: 56px; animation: rot 1.6s ease-in-out infinite; }
 @keyframes rot { 0%, 30% { transform: rotate(90deg); } 60%, 100% { transform: rotate(0deg); } }
 body.touch.landscape #rotate-hint { display: flex; }
 
-/* ───── R6：任务 / 海况 / Boss ───── */
+
 .combo { position: static; display: inline-block; line-height: 1; }
 .mis-row { position: absolute; left: 50%; transform: translateX(-50%); top: calc(var(--u)*21.5); display: flex; gap: calc(var(--u)*1.6); z-index: 2; }
 .mis-row.dive { top: auto; bottom: calc(var(--u)*2.4); pointer-events: none; }
@@ -415,3 +415,99 @@ body.touch.landscape #rotate-hint { display: flex; }
 .boss-pill { display: flex; align-items: center; gap: calc(var(--u)*.8); font-size: calc(var(--u)*4); font-weight: 900; color: #ffd23a; }
 .boss-pill i { width: calc(var(--u)*3.2); height: calc(var(--u)*3.2); border-radius: calc(var(--u)*.8); background: #ffffff30; box-shadow: inset 0 0 0 calc(var(--u)*.3) #ffd23a; }
 .boss-pill i.on { background: #ff4f6a; }
+
+
+
+.av { display: inline-flex; align-items: center; justify-content: center; flex: none; width: calc(var(--u)*7.4); height: calc(var(--u)*7.4); border-radius: 50%; object-fit: cover; background: #cfe3f5; color: #23405e; font-weight: 900; font-size: calc(var(--u)*3.4); box-shadow: 0 0 0 calc(var(--u)*.45) #fff, 0 calc(var(--u)*.4) calc(var(--u)*.8) #0003; }
+.av-letter { background: linear-gradient(#7cc8ff, #3a7ee8); color: #fff; }
+.row-item .rk-av { margin-left: calc(var(--u)*-1); }
+.me-strip { display: flex; align-items: center; gap: calc(var(--u)*2); margin-top: calc(var(--u)*2); padding: calc(var(--u)*1.6) calc(var(--u)*2.4); border-radius: calc(var(--u)*3); background: #fff; color: #23405e; }
+.me-strip b { font-size: calc(var(--u)*3.6); }
+.me-strip small { margin-left: auto; color: #6a8aa8; font-weight: 800; font-size: calc(var(--u)*2.4); }
+.chat-line { display: flex; align-items: flex-start; gap: calc(var(--u)*1.6); }
+.chat-line .chat-av { width: calc(var(--u)*6.4); height: calc(var(--u)*6.4); font-size: calc(var(--u)*3); }
+.chat-line .cl-body { display: flex; flex-direction: column; min-width: 0; }
+.chat-line .cl-body span { word-break: break-word; }
+.lm-dot.has-av { padding: 0; overflow: hidden; }
+.lm-dot .lm-av { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; }
+.lm-dot .lm-av.av-letter { display: flex; align-items: center; justify-content: center; }
+.wb-row .wb-av { width: 24px; height: 24px; border-radius: 50%; object-fit: cover; flex: none; background: #2a5a8a; box-shadow: 0 0 0 2px #ffffff55; }
+.wb-row .wb-av.av-letter { display: inline-flex; align-items: center; justify-content: center; font-size: 14px; color: #fff; }
+
+
+
+
+#ui .ctx-btn.big-ctx { width: calc(var(--u)*27) !important; height: calc(var(--u)*25) !important; animation: ctxBob 1.6s ease-in-out infinite; }
+#ui .ctx-btn.big-ctx::before { content: ''; position: absolute; left: 50%; top: 40%; width: calc(var(--u)*20); height: calc(var(--u)*20); transform: translate(-50%, -50%); border-radius: 50%;
+  background: radial-gradient(#ffe27a66, #ffb02e22 55%, transparent 70%); animation: ctxGlow 1.6s ease-in-out infinite; pointer-events: none; }
+#ui .ctx-btn.big-ctx img, #ui .ctx-btn.big-ctx > span:first-child { position: relative; width: calc(var(--u)*17); height: calc(var(--u)*17); }
+#ui .ctx-btn.big-ctx > span.ol { position: relative; font-size: calc(var(--u)*5.2); margin-top: calc(var(--u)*-1.2); color: #ffe27a; }
+#ui .ctx-btn.big-ctx.press { animation: none; transform: scale(.9); }
+@keyframes ctxBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(calc(var(--u)*-1.2)); } }
+@keyframes ctxGlow { 0%, 100% { opacity: .55; transform: translate(-50%, -50%) scale(.9); } 50% { opacity: 1; transform: translate(-50%, -50%) scale(1.08); } }
+
+
+.catch-cards { top: calc(var(--u)*31) !important; left: calc(var(--u)*2) !important; gap: calc(var(--u)*.8) !important; }
+.catch-card { width: auto !important; max-width: calc(var(--u)*36); gap: calc(var(--u)*1) !important; padding: calc(var(--u)*.5) calc(var(--u)*2) calc(var(--u)*.5) calc(var(--u)*.5) !important;
+  border-radius: 99px !important; background: #0a1e3c73 !important; box-shadow: none !important; }
+.catch-card .cc-img { width: calc(var(--u)*8.4) !important; height: calc(var(--u)*8.4) !important; border-radius: 50% !important; box-shadow: 0 0 0 calc(var(--u)*.35) var(--rc) !important; }
+.catch-card .cc-name { font-size: calc(var(--u)*2.9) !important; }
+.catch-card .cc-sub { display: none; }
+.catch-card .cc-tag { font-size: calc(var(--u)*1.9) !important; top: calc(var(--u)*-1.2) !important; left: calc(var(--u)*.4) !important; }
+.catch-card .cc-tag.gold { position: static; margin-left: calc(var(--u)*.6); font-size: calc(var(--u)*2.3) !important; }
+.catch-card .cc-count { position: static !important; font-size: calc(var(--u)*3.4) !important; margin-left: calc(var(--u)*.4); }
+
+
+.book-cell.tap3d { cursor: pointer; position: relative; }
+.book-cell .b3d { position: absolute; right: calc(var(--u)*.8); top: calc(var(--u)*.8); font-style: normal; font-size: calc(var(--u)*1.9); font-weight: 900; color: #fff;
+  background: #3a7ee8; border-radius: 99px; padding: 0 calc(var(--u)*.9); box-shadow: 0 calc(var(--u)*.3) 0 #23405e55; }
+.fish3d { position: absolute; inset: 0; z-index: 60; display: flex; flex-direction: column; pointer-events: auto;
+  background: radial-gradient(ellipse at 50% 45%, #2a7fc4 0%, #0f3f72 55%, #071a33 100%); animation: f3in .22s ease-out; }
+.fish3d.gold { background: radial-gradient(ellipse at 50% 45%, #fff1a8 0%, #d79a1c 45%, #3a2406 100%); }
+@keyframes f3in { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }
+.fish3d .f3-canvas { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; touch-action: none; cursor: grab; }
+.fish3d .f3-close { position: absolute; left: calc(var(--u)*3); top: calc(var(--u)*3 + var(--sat, 0px)); z-index: 2; width: calc(var(--u)*11); height: calc(var(--u)*11); border-radius: 50%; border: 0;
+  background: #ffffff2e; color: #fff; font-size: calc(var(--u)*5.5); font-weight: 900; }
+.fish3d .f3-head { position: relative; z-index: 1; margin: calc(var(--u)*16 + var(--sat, 0px)) calc(var(--u)*5) 0; text-align: center; pointer-events: none; }
+.fish3d .f3-name { font-size: calc(var(--u)*7.4); font-weight: 900; color: var(--rc); line-height: 1.05; }
+.fish3d .f3-sub { margin-top: calc(var(--u)*1); font-size: calc(var(--u)*3.2); font-weight: 800; color: #dff2ff; }
+.fish3d .f3-sub .f3-rar { color: var(--rc); }
+.fish3d .f3-hint { position: relative; z-index: 1; margin-top: auto; text-align: center; font-size: calc(var(--u)*3); font-weight: 800; color: #ffffffb0; pointer-events: none; }
+.fish3d .f3-foot { position: relative; z-index: 1; padding: calc(var(--u)*2.4) calc(var(--u)*4) calc(var(--u)*5 + var(--sab, 0px)); pointer-events: none; }
+.fish3d .f3-stats { display: flex; justify-content: center; gap: calc(var(--u)*2.4); margin-bottom: calc(var(--u)*2.4); }
+.fish3d .f3-stats > div { display: flex; flex-direction: column; align-items: center; min-width: calc(var(--u)*20); padding: calc(var(--u)*1.2) calc(var(--u)*2); border-radius: calc(var(--u)*2.6); background: #00000040; }
+.fish3d .f3-stats b { display: flex; align-items: center; gap: calc(var(--u)*.6); font-size: calc(var(--u)*4); font-weight: 900; color: #ffe27a; }
+.fish3d .f3-stats b img, .fish3d .f3-stats b > span { width: calc(var(--u)*4.4); height: calc(var(--u)*4.4); font-size: calc(var(--u)*3.6); }
+.fish3d .f3-stats span { font-size: calc(var(--u)*2.4); font-weight: 800; color: #dff2ff; }
+.fish3d .f3-forms { display: flex; justify-content: center; gap: calc(var(--u)*2); pointer-events: auto; }
+.fish3d .f3-form { width: calc(var(--u)*18); padding: calc(var(--u)*1) 0; border-radius: calc(var(--u)*2.6); border: 0; background: #ffffff26; color: #fff; display: flex; flex-direction: column; align-items: center; gap: calc(var(--u)*.4); font-weight: 900; font-size: calc(var(--u)*2.4); }
+.fish3d .f3-form img { width: calc(var(--u)*11); height: calc(var(--u)*11); image-rendering: pixelated; }
+.fish3d .f3-form.on { background: #ffffff; color: #23405e; box-shadow: 0 0 0 calc(var(--u)*.5) var(--rc); }
+.fish3d .f3-form.gold.on { color: #8a5a10; }
+.fish3d .f3-form.locked { opacity: .45; }
+
+
+#ui.tut .side-col, #ui.tut .mis-row, #ui.tut .cond-chip, #ui.tut .live-meter, #ui.tut .joy, #ui.tut .ctx-btn, #ui.tut .tp-right,
+#ui.tut .act-row .big-btn:not(.tut-focus), #ui.tut-notop .top-panel { visibility: hidden; }
+.big-btn.tut-focus { position: relative; animation: tutPulse 1s ease-in-out infinite; }
+.big-btn.tut-focus::before { content: ''; position: absolute; inset: calc(var(--u)*-1.6); border-radius: calc(var(--u)*5); border: calc(var(--u)*.7) solid #fff; opacity: .8; animation: tutRing 1s ease-out infinite; pointer-events: none; }
+@keyframes tutPulse { 50% { transform: scale(1.1); filter: brightness(1.25); } }
+@keyframes tutRing { from { transform: scale(.9); opacity: .9; } to { transform: scale(1.25); opacity: 0; } }
+.tut-finger { position: absolute; right: calc(var(--u)*-7); bottom: calc(var(--u)*-7); font-size: calc(var(--u)*10); font-style: normal; line-height: 1; pointer-events: none; animation: tutTap .7s ease-in-out infinite; filter: drop-shadow(0 calc(var(--u)*.5) calc(var(--u)*.6) #0008); }
+@keyframes tutTap { 0%, 100% { transform: translate(0, 0) rotate(-12deg); } 50% { transform: translate(calc(var(--u)*-2), calc(var(--u)*-2.5)) rotate(-12deg) scale(.88); } }
+#ui.tut-reveal .side-col, #ui.tut-reveal .mis-row, #ui.tut-reveal .cond-chip, #ui.tut-reveal .live-meter, #ui.tut-reveal .tp-right, #ui.tut-reveal .joy, #ui.tut-reveal .act-row .big-btn:not(.tut-focus) { animation: fadeIn .9s ease-out both; }
+.intro-cap { position: absolute; left: 0; right: 0; top: 17%; text-align: center; pointer-events: none; z-index: 5; }
+.intro-cap .ic1 { font-size: calc(var(--u)*7.4); font-weight: 900; color: #fff; line-height: 1.15; }
+.intro-cap .ic2 { font-size: calc(var(--u)*5.6); font-weight: 900; color: #9ff4ff; margin-top: calc(var(--u)*1.4); }
+.intro-cap .ic2 s { color: #ff8a8a; text-decoration-thickness: calc(var(--u)*.6); }
+.intro-cap .ic2 b { color: #ffe27a; }
+.intro-cap.show { animation: capIn .4s cubic-bezier(.2, 1.6, .4, 1) both; }
+.intro-cap.out { animation: capOut .38s ease-in both; }
+@keyframes capIn { from { opacity: 0; transform: scale(1.6); } to { opacity: 1; transform: none; } }
+@keyframes capOut { to { opacity: 0; transform: translateY(calc(var(--u)*-4)); } }
+.steer-hint { position: absolute; left: calc(var(--u)*5); bottom: calc(var(--u)*6); width: calc(var(--u)*30); height: calc(var(--u)*30); pointer-events: none; z-index: 4; }
+.steer-hint .sh-arrows { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); text-align: center; font-style: normal; font-size: calc(var(--u)*5); color: #fff; opacity: .85; }
+.steer-hint .sh-finger { position: absolute; left: 50%; top: 52%; font-size: calc(var(--u)*11); font-style: normal; line-height: 1; margin-left: calc(var(--u)*-4); animation: steerSwipe 1.2s ease-in-out infinite; filter: drop-shadow(0 calc(var(--u)*.5) calc(var(--u)*.6) #0008); }
+@keyframes steerSwipe { 0%, 100% { transform: translateX(calc(var(--u)*-8)); } 50% { transform: translateX(calc(var(--u)*8)); } }
+.intro-cap .ic1 small { display: block; font-size: .42em; letter-spacing: .35em; opacity: .9; }
+.intro-cap .ic1 .gold { color: #ffd23a; }

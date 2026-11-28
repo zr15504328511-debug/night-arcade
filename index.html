@@ -2,48 +2,38 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>夜市游戏厅 · Night Arcade</title>
-<meta name="description" content="一个人做的一柜子小游戏，打开就能玩。">
-<meta name="theme-color" content="#14110f">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2314110f'/><circle cx='32' cy='32' r='15' fill='%23ff5a36'/><circle cx='32' cy='32' r='6' fill='%23f4ead8'/></svg>">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>夜市游戏厅</title>
+<meta name="theme-color" content="#120d16">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23120d16'/><circle cx='32' cy='32' r='15' fill='%23ff5a36'/><circle cx='32' cy='32' r='6' fill='%23f4ead8'/></svg>">
 <link rel="stylesheet" href="assets/arcade.css">
+<script type="importmap">{"imports":{"three":"./assets/vendor/three.module.min.js"}}</script>
 </head>
 <body>
-<div class="grain" aria-hidden="true"></div>
+<canvas id="gl"></canvas>
+<header class="logo"><i></i>夜市游戏厅</header>
+<div class="loading" id="loading"><span></span><span></span><span></span></div>
+<div class="hint" id="hint" aria-hidden="true"><svg viewBox="0 0 24 40"><path d="M12 2v30M3 23l9 11 9-11" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
 
-<header class="mast">
-  <div class="mast-top">
-    <span class="tag">OPEN · 24H</span>
-    <span class="tag tag-dim" id="count">— 台机器</span>
+<section class="card" id="card" hidden>
+  <h2 id="cName"></h2>
+  <p class="blurb" id="cBlurb"></p>
+  <p class="ctl" id="cCtl"></p>
+  <div class="row">
+    <button class="nav" id="prev" aria-label="上一个">‹</button>
+    <button class="go" id="play" aria-label="开始游戏"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
+    <button class="nav" id="next" aria-label="下一个">›</button>
   </div>
-  <h1 class="title">
-    <span class="title-zh">夜市游戏厅</span>
-    <span class="title-en">Night<br>Arcade</span>
-  </h1>
-  <p class="lede">一个人在深夜做的一柜子小游戏。<br>不用下载、不用登录，点开就玩。</p>
-  <nav class="filters" id="filters" aria-label="按类型筛选"></nav>
-</header>
-
-<main>
-  <ol class="shelf" id="shelf"></ol>
-  <p class="empty" id="empty" hidden>这一类暂时还没有机器。</p>
-</main>
-
-<footer class="foot">
-  <span>全部为浏览器原生运行 · 建议用电脑或手机 Chrome / Safari</span>
-  <span class="foot-mark">◉ 夜市游戏厅</span>
-</footer>
+</section>
 
 <dialog class="player" id="player">
   <div class="player-bar">
-    <button class="pbtn" id="closeBtn" aria-label="返回">← 返回</button>
-    <div class="player-title" id="playerTitle"></div>
-    <a class="pbtn" id="popBtn" target="_blank" rel="noopener">新窗口 ↗</a>
+    <button class="pbtn" id="closeBtn" aria-label="返回">←</button>
+    <div class="player-title"><b id="pName"></b><span id="pDesc"></span></div>
+    <a class="pbtn" id="popBtn" target="_blank" rel="noopener" aria-label="新窗口">↗</a>
   </div>
   <div class="player-stage"><iframe id="frame" title="游戏" allow="autoplay; fullscreen; gamepad; camera; microphone; accelerometer; gyroscope" allowfullscreen></iframe></div>
 </dialog>
-
-<script src="assets/arcade.js" defer></script>
+<script type="module" src="assets/arcade.js"></script>
 </body>
 </html>

@@ -2,7 +2,6 @@
 import json, pathlib
 
 root = pathlib.Path(__file__).resolve().parent.parent
-order = ["playable", "demo"]
 games = []
 for meta in sorted((root / "games").glob("*/meta.json")):
     d = meta.parent
@@ -10,11 +9,11 @@ for meta in sorted((root / "games").glob("*/meta.json")):
         continue
     m = json.loads(meta.read_text("utf-8"))
     m["slug"] = d.name
-    for name in ("cover.webp", "cover.jpg", "cover.png"):
-        if (d / name).exists():
-            m["cover"] = f"games/{d.name}/{name}"
-            break
+    cover = root / "assets" / "covers" / f"{d.name}.webp"
+    if cover.exists():
+        m["cover"] = f"assets/covers/{d.name}.webp"
     games.append(m)
-games.sort(key=lambda g: (order.index(g.get("status", "playable")) if g.get("status") in order else 9, g["slug"]))
+FEATURED = ["sky-rush","gloop-quest","dig-down","sling-club","poop-hero","sky-bounce","reel-raiders","turbo-snail","sling-smash","happy-downstairs","backrooms"]
+games.sort(key=lambda g: (FEATURED.index(g["slug"]) if g["slug"] in FEATURED else 99, g["slug"]))
 (root / "games.json").write_text(json.dumps(games, ensure_ascii=False, indent=1), "utf-8")
 print(f"{len(games)} games")
