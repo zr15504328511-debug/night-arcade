@@ -18,30 +18,10 @@
       }
       html { touch-action: manipulation; }
     </style>
-    <script>
-      if (window && typeof window === 'object') {
-        // env initialization
-        window.__Game_Context__ = { language: 'en-US', user_region: 'US', agent_variant: 'standard' }
-
-        // performance timing
-        if (typeof performance !== 'undefined' && typeof performance.now === 'function') {
-          window.__MEME_PERF__ = { pageStart: performance.now() }
-          try { performance.mark('meme_page_start') } catch (_) {}
-        }
-      }
-    </script>
-<script>(function(){var O=location.origin;function ok(u){try{var x=new URL(u,location.href);return x.origin===O||x.protocol==='data:'||x.protocol==='blob:'}catch(e){return true}}
-var F=window.fetch;window.fetch=function(i,n){var u=typeof i==='string'?i:(i&&i.url)||String(i);if(!ok(u))return Promise.reject(new TypeError('offline'));return F.apply(this,arguments)};
-var X=XMLHttpRequest.prototype.open;XMLHttpRequest.prototype.open=function(m,u){this.__blk=!ok(u);return X.apply(this,arguments)};var S=XMLHttpRequest.prototype.send;XMLHttpRequest.prototype.send=function(){if(this.__blk){var s=this;setTimeout(function(){s.dispatchEvent(new Event('error'))},0);return}return S.apply(this,arguments)};
-try{var V=navigator.vibrate;if(V)navigator.vibrate=function(){try{if(navigator.userActivation&&!navigator.userActivation.hasBeenActive)return false;return V.apply(navigator,arguments)}catch(e){return false}}}catch(e){}
-if(navigator.sendBeacon){navigator.sendBeacon=function(u){return ok(u)?false:false}}})();</script>
-    <script type="module" crossorigin src="assets/index-Cmf6i362.js"></script>
-    <link rel="modulepreload" crossorigin href="assets/vendor-query-BhrIkpzZ.js">
-    <link rel="modulepreload" crossorigin href="assets/vendor-react-CiDXV_hb.js">
-    <link rel="stylesheet" crossorigin href="assets/index-BGwwgyVV.css">
-  
-
-</head>
+    <script type="module" crossorigin src="./assets/index-HAhZi66s.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/vendor-react-Dt8B4mpO.js">
+    <link rel="stylesheet" crossorigin href="./assets/style-BEg3KD0V.css">
+  </head>
   <body>
     <div id="root"></div>
   </body>
