@@ -1,0 +1,10 @@
+{
+  "slug": "playground-party",
+  "title": "Playground Party",
+  "titleZh": "游乐场派对",
+  "blurb": "五款操场小游戏任你挑，跳远比赛、合作拉杆、默契问答，和机器人一较高下。",
+  "genre": "休闲",
+  "orientation": "portrait",
+  "controls": "点击开始，左右切换卡片选游戏，按提示点击或按住按钮完成每轮挑战。",
+  "status": "playable"
+}

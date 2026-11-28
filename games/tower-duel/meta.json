@@ -1,0 +1,10 @@
+{
+  "slug": "tower-duel",
+  "title": "Tower Duel",
+  "titleZh": "塔楼对决",
+  "blurb": "与AI比拼盖楼，楼层越高金币越多，攒钱买核弹轰平对手的塔楼。",
+  "genre": "对战",
+  "orientation": "portrait",
+  "controls": "点击屏幕放下楼层，对准下方楼顶，攒够金币后点底部道具攻击对手。",
+  "status": "playable"
+}

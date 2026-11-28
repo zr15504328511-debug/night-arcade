@@ -132,6 +132,17 @@
   "cover": "assets/covers/beat-music.webp"
  },
  {
+  "slug": "calling",
+  "title": "Your Kind of Person",
+  "titleZh": "来电",
+  "blurb": "选个主题做趣味测试，看看谁和你最合拍，再和匹配对象聊上几句。",
+  "genre": "互动",
+  "orientation": "portrait",
+  "controls": "点击按钮接听来电，左右滑动选主题，点选答案和回复选项推进剧情。",
+  "status": "playable",
+  "cover": "assets/covers/calling.webp"
+ },
+ {
   "slug": "camera-challenge",
   "title": "Camera Challenge",
   "titleZh": "镜头挑战",
@@ -198,6 +209,17 @@
   "cover": "assets/covers/pig-wash.webp"
  },
  {
+  "slug": "playground-party",
+  "title": "Playground Party",
+  "titleZh": "游乐场派对",
+  "blurb": "五款操场小游戏任你挑，跳远比赛、合作拉杆、默契问答，和机器人一较高下。",
+  "genre": "休闲",
+  "orientation": "portrait",
+  "controls": "点击开始，左右切换卡片选游戏，按提示点击或按住按钮完成每轮挑战。",
+  "status": "playable",
+  "cover": "assets/covers/playground-party.webp"
+ },
+ {
   "slug": "sketchbike-garage",
   "title": "Sketchbike Garage",
   "titleZh": "描线修车铺",
@@ -207,6 +229,17 @@
   "controls": "长按画面骑车，进修车铺后在自己的画板上沿零件轮廓拖动描线。",
   "status": "playable",
   "cover": "assets/covers/sketchbike-garage.webp"
+ },
+ {
+  "slug": "tower-duel",
+  "title": "Tower Duel",
+  "titleZh": "塔楼对决",
+  "blurb": "与AI比拼盖楼，楼层越高金币越多，攒钱买核弹轰平对手的塔楼。",
+  "genre": "对战",
+  "orientation": "portrait",
+  "controls": "点击屏幕放下楼层，对准下方楼顶，攒够金币后点底部道具攻击对手。",
+  "status": "playable",
+  "cover": "assets/covers/tower-duel.webp"
  },
  {
   "slug": "triple-pinball",
