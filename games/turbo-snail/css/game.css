@@ -2415,3 +2415,7 @@ body.mode-park .ts-item { display: none; }
 .combo-timer-fill { background: linear-gradient(90deg, #a855f7, #22e5ff, #b6ff3d, #ffd34d) !important; }
 .park-mission-pill { top: calc(max(8px, var(--st, env(safe-area-inset-top))) + 104px) !important; left: 50% !important; background: rgba(11,16,38,.7) !important; border: 1.5px solid rgba(255,211,77,.6) !important; color: #fff !important; }
 .pm-title { color: #fff !important; }
+
+/* fix: action buttons inherited pointer-events:none from #bottom-controls */
+.ts-act,.ts-act *{pointer-events:auto}
+.ts-act-lbl{pointer-events:none}
