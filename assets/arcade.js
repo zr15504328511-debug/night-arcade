@@ -233,27 +233,39 @@ function showCard() {
 }
 function hideCard() { card.hidden = true; }
 
-const player = $('#player'), frame = $('#frame');
+const player = $('#player');
+// A fresh iframe per game: navigating an existing iframe adds browser history
+// entries, which made the back/exit button need several presses.
+function mountFrame(url) {
+  const old = $('#frame'); const f = document.createElement('iframe');
+  f.id = 'frame'; f.title = '游戏'; f.allowFullscreen = true;
+  f.allow = 'autoplay; fullscreen; gamepad; camera; microphone; accelerometer; gyroscope';
+  if (url) f.src = url;
+  old.replaceWith(f);
+}
 function openGame(i = current) {
   const g = games[i]; if (!g) return;
   const url = `games/${g.slug}/`;
-  if (matchMedia('(max-width: 560px)').matches) { location.href = url; return; }
   $('#pName').textContent = g.titleZh || g.title;
   $('#pDesc').textContent = g.blurb || '';
   $('#pDesc').title = g.controls || '';
   $('#popBtn').href = url;
   player.classList.toggle('portrait', g.orientation === 'portrait');
-  frame.src = url;
+  mountFrame(url);
   if (!player.open) player.showModal();
-  if (location.hash !== `#${g.slug}`) history.pushState({ slug: g.slug }, '', `#${g.slug}`);
+  history.replaceState(null, '', `#${g.slug}`);
 }
-function closeGame() { if (!player.open) return; frame.src = 'about:blank'; player.close(); }
+function closeGame() {
+  if (!player.open) return;
+  mountFrame(null);
+  player.close();
+  history.replaceState(null, '', location.pathname + location.search);
+}
 $('#play').addEventListener('click', () => openGame());
 $('#prev').addEventListener('click', () => step(-1));
 $('#next').addEventListener('click', () => step(1));
-$('#closeBtn').addEventListener('click', () => (history.state && history.state.slug ? history.back() : (history.replaceState(null, '', location.pathname), closeGame())));
-player.addEventListener('cancel', (e) => { e.preventDefault(); $('#closeBtn').click(); });
-addEventListener('popstate', () => { if (!location.hash) closeGame(); });
+$('#closeBtn').addEventListener('click', closeGame);
+player.addEventListener('cancel', (e) => { e.preventDefault(); closeGame(); });
 addEventListener('keydown', (e) => {
   if (player.open) return;
   if (e.code === 'Space') { e.preventDefault(); lever.v += 14; pull(); }
