@@ -433,12 +433,17 @@ Promise.all([
   const start = Math.floor(Math.random() * games.length);
   reel.offset = start; current = start;
   if (location.hash) { const i = games.findIndex((g) => `#${g.slug}` === location.hash); if (i >= 0) { reel.offset = current = i; attract = false; landed = true; showCard(); } }
-  games.forEach((g, i) => {
-    comps[i] = composeFrame(g, null, palette[i % palette.length]);
-    if (!g.cover) return;
+  // covers: current + neighbours first, the rest a few at a time in the background
+  games.forEach((g, i) => { comps[i] = composeFrame(g, null, palette[i % palette.length]); });
+  const loadCover = (i) => new Promise((res) => {
+    const g = games[i]; if (!g || !g.cover || g._loading) return res(); g._loading = true;
     const img = new Image(); img.decoding = 'async';
-    img.onload = () => { comps[i] = composeFrame(g, img); };
-    img.src = g.cover;
+    img.onload = () => { comps[i] = composeFrame(g, img); res(); }; img.onerror = res; img.src = g.cover;
+  });
+  const order = [0, 1, -1, 2, -2].map((d) => mod(current + d, games.length));
+  Promise.all(order.map(loadCover)).then(async () => {
+    const rest = games.map((_, i) => i).filter((i) => !order.includes(i));
+    for (let k = 0; k < rest.length; k += 3) await Promise.all(rest.slice(k, k + 3).map(loadCover));
   });
   drawMarquee(games[current].titleZh || games[current].title);
   $('#loading').classList.add('done');
