@@ -1,0 +1,10 @@
+{
+  "slug": "beat-music",
+  "title": "Pulse Field",
+  "titleZh": "节拍点阵",
+  "blurb": "让点阵随五种曲风起伏，拖动聚光灯，照亮藏在声浪里的字样。",
+  "genre": "音乐",
+  "orientation": "any",
+  "controls": "点 Create 开始，拖动光点并点选曲风，空格可暂停或继续音乐。",
+  "status": "playable"
+}

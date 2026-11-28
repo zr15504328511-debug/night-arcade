@@ -1,0 +1,10 @@
+{
+  "slug": "sling-smash",
+  "title": "Sling Smash",
+  "titleZh": "弹弓大冲撞",
+  "blurb": "在广场练出力气，用巨型弹弓把自己射向沿途障碍，冲击关底大门。",
+  "genre": "动作",
+  "orientation": "portrait",
+  "controls": "拖动摇杆移动，点击锻炼；登上弹弓后向下拖动并松手发射。",
+  "status": "playable"
+}

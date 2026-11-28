@@ -1,0 +1,10 @@
+{
+  "slug": "dig-down",
+  "title": "Dig Down",
+  "titleZh": "一直向下挖",
+  "blurb": "点碎岩层赚取金币，招募矿工、锻造矿镐，一层层挖向行星深处。",
+  "genre": "休闲",
+  "orientation": "portrait",
+  "controls": "点击矿块开采，从下方菜单招募矿工、升级装备或查看矿场。",
+  "status": "playable"
+}

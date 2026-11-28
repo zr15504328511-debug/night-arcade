@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#a3dfec"><title>Camera Challenge</title><link rel="icon" href="data:,"><link rel="stylesheet" href="./game.css"></head><body>
+<main>
+<header><div><h1>Camera<br><i>Challenge</i><b>.</b></h1><button id="album" class="album">My album <span id="count">0</span></button></div><img src="./media/cover-art.webp" alt=""></header>
+<section class="housing"><div class="heading"><h2 id="heading">Move to Play</h2><span id="score">01 / 03</span></div>
+<div id="play">
+<div class="finder"><canvas width="540" height="560" id="scene" aria-label="Viewfinder. Drag or use arrow keys to aim." tabindex="0"></canvas><span id="source">Sample scene</span><i class="corners"></i></div>
+<p id="tip" aria-live="polite"></p>
+<div class="tools"><button id="lens">Use camera</button><button id="snap" aria-label="Take photo"><span></span></button><button id="sample">Next scene</button></div>
+<nav aria-label="Challenge tracks"><button aria-pressed="true" data-mode="0"><img src="./media/move.webp" alt="">Move to Play</button><button aria-pressed="false" data-mode="1"><img src="./media/snap.webp" alt="">Snap &amp; Create</button><button aria-pressed="false" data-mode="2"><img src="./media/free.webp" alt="">Freestyle</button></nav></div>
+<div id="review" hidden><figure><img id="print" alt="Your captured shot"><figcaption id="caption"></figcaption></figure><button id="again" class="pink">Take another shot</button><button id="see" class="minor">View my album</button></div>
+<div id="gallery" hidden><div id="prints"></div><button id="back" class="pink">Back to camera</button></div>
+</section></main><video id="video" playsinline muted hidden></video><script src="./game.js" defer></script></body></html>

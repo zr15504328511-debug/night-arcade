@@ -1,0 +1,10 @@
+{
+  "slug": "gloop-quest",
+  "title": "Gloop Quest",
+  "titleZh": "黏黏大冒险",
+  "blurb": "操控史莱姆吞食长大，分裂身体压住机关，收集星星打开通往新区域的大门。",
+  "genre": "解谜",
+  "orientation": "any",
+  "controls": "用摇杆或 WASD 移动，长按跳跃键或空格蓄力，E 分裂，R 合并，Q 切换元素。",
+  "status": "playable"
+}

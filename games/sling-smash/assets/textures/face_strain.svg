@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="#1b1d2e" stroke="#1b1d2e" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title">
+  <title id="title">Straining</title>
+  <path d="m51 70 42 16m112-16-42 16M56 117l32-12-27-12m139 24-32-12 27-12" fill="none" stroke-width="13" />
+  <rect x="75" y="153" width="106" height="43" rx="12" fill="#fff" stroke-width="10" />
+  <path d="M81 174h94m-66-16v33m38-33v33" fill="none" stroke-width="6" />
+</svg>

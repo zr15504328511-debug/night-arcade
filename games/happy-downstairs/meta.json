@@ -1,0 +1,10 @@
+{
+  "slug": "happy-downstairs",
+  "title": "Happy Downstairs",
+  "titleZh": "欢乐下楼梯",
+  "blurb": "在美食广场走近食物吃胖身体，再沿螺旋楼梯翻滚，挑战最远距离。",
+  "genre": "动作",
+  "orientation": "portrait",
+  "controls": "摇杆或 WASD 移动进食，蓄满半格体重后点 ROLL，滑行中点按跳跃。",
+  "status": "playable"
+}

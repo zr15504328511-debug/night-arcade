@@ -1,0 +1,66 @@
+@font-face {
+  font-family: game-display;
+  src: url("../assets/fonts/game-display-latin.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400 800;
+  unicode-range: U+0020-00FF, U+2010-2027, U+2030-203A, U+2192, U+2212, U+221E;
+}
+
+@font-face {
+  font-family: game-display;
+  src: url("../assets/fonts/game-display.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+  unicode-range: U+2E80-9FFF, U+F900-FAFF, U+FF00-FFEF, U+20000-323AF;
+}
+
+:root {
+  --ink-edge: #2a1a10;
+  --ink-soft: #694c34;
+  --edge: 3px solid var(--ink-edge);
+  --edge-small: 2px solid var(--ink-edge);
+  --surface-panel: #fff6e0;
+  --surface-card: #fffdf6;
+  --surface-lock: #eedfca;
+  --band-head: linear-gradient(#ffd48a 0%, #ffae59 54%, #ee8c43 100%);
+  --gold-top: #ffe36e;
+  --gold-bottom: #ffb521;
+  --gold-lip: #8a4b00;
+  --blue-top: #7fd6ff;
+  --blue-bottom: #2fa8f0;
+  --blue-lip: #1a5f99;
+  --green-top: #8bea5c;
+  --green-bottom: #3dba2c;
+  --green-lip: #1f6e14;
+  --red-top: #ff7b6b;
+  --red-bottom: #e8413a;
+  --red-lip: #8c1d16;
+  --purple-top: #c59bff;
+  --purple-bottom: #8a4ff0;
+  --purple-lip: #4c2696;
+  --cyan-top: #8ff3ff;
+  --cyan-bottom: #22c3e6;
+  --cyan-lip: #0e6f86;
+  --radius-sm: 14px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --ease-pop: cubic-bezier(.34, 1.56, .64, 1);
+  --time-fast: 120ms;
+  --time-mid: 220ms;
+  --time-slow: 360ms;
+  --ico-small: 24px;
+  --ico-medium: 32px;
+  --ico-large: 48px;
+  --ico-hero: 64px;
+  --font-body: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-display: game-display, "PingFang SC", "Microsoft YaHei", sans-serif;
+  
+  --capsule-width: 108px;
+  --capsule-height: 56px;
+  --top-safe: max(var(--safe-top, 0px), env(safe-area-inset-top, 0px));
+  --right-safe: max(var(--safe-right, 0px), env(safe-area-inset-right, 0px));
+  --bottom-safe: max(var(--safe-bottom, 0px), env(safe-area-inset-bottom, 0px));
+  --left-safe: max(var(--safe-left, 0px), env(safe-area-inset-left, 0px));
+}

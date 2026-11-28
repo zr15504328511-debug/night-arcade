@@ -1,0 +1,10 @@
+{
+  "slug": "reel-raiders",
+  "title": "Reel Raiders",
+  "titleZh": "怒海狂捞",
+  "blurb": "驾船驶向不同海域，从潜艇发射机械爪捕鱼，回港卖鱼升级舰船。",
+  "genre": "冒险",
+  "orientation": "portrait",
+  "controls": "摇杆或 WASD 驾船，离港减速后点 Dive，水下点按鱼的位置发射机械爪。",
+  "status": "playable"
+}

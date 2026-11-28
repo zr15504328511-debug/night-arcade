@@ -1,0 +1,10 @@
+{
+  "slug": "camera-challenge",
+  "title": "Camera Challenge",
+  "titleZh": "镜头挑战",
+  "blurb": "从追光、定格和自由构图中挑选任务，用镜头或样片完成拍摄并收藏。",
+  "genre": "休闲",
+  "orientation": "portrait",
+  "controls": "选择赛道，按提示拖动取景框或把握快门时机，完成照片会收入本地相册。",
+  "status": "playable"
+}

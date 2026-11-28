@@ -1,0 +1,10 @@
+{
+  "slug": "turbo-snail",
+  "title": "Turbo Snail",
+  "titleZh": "极速蜗牛",
+  "blurb": "操控蜗牛在立体乐园翻滚腾空，也能切换赛道，与电脑车手比拼速度。",
+  "genre": "竞速",
+  "orientation": "portrait",
+  "controls": "摇杆或方向键转向移动，空格跳跃，按住 Shift 滚壳，E 键加速。",
+  "status": "playable"
+}

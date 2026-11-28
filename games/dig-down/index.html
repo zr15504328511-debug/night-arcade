@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en" class="icons-fallback">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <link rel="icon" href="data:,">
+    <title data-i18n="game.pageTitle">Dig Down</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="app-backdrop">
+    <main id="game-stage" class="track-a-stage" data-game-stage="dig-down" data-phase="playing" data-ui>
+      <canvas id="game-canvas" class="track-a-canvas" data-graphics="starting" aria-label="Dig Down 3D mine" data-i18n-aria-label="game.canvas"></canvas>
+      <canvas id="fx-overlay-canvas" class="fx-overlay-canvas" aria-hidden="true"></canvas>
+      <p id="graphics-error" class="track-a-graphics-error hidden" role="alert" data-i18n="game.graphicsError">The 3D mine couldn't start. Refresh to try again.</p>
+
+      <div id="boot-loader" class="boot-loader" role="status">
+        <div class="boot-title display" data-i18n="game.title">Dig Down</div>
+        <div class="boot-play">
+          <div class="boot-rock" data-damage="0">
+            <span class="boot-crack" data-n="1"></span><span class="boot-crack" data-n="2"></span><span class="boot-crack" data-n="3"></span>
+          </div>
+          <div class="boot-pick">
+            <svg viewBox="0 0 100 100" aria-hidden="true">
+              <line x1="72" y1="88" x2="36" y2="33" stroke="#2a1a10" stroke-width="16" stroke-linecap="round"/>
+              <line x1="72" y1="88" x2="36" y2="33" stroke="#a86a3c" stroke-width="9" stroke-linecap="round"/>
+              <line x1="69" y1="86" x2="40" y2="42" stroke="#d29a62" stroke-width="3" stroke-linecap="round"/>
+              <path d="M66 8 Q18 6 3 54 Q26 26 66 8 Z" fill="#c9d3df" stroke="#2a1a10" stroke-width="5" stroke-linejoin="round"/>
+              <path d="M58 11 Q24 13 10 42" fill="none" stroke="#f5f9ff" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+        <div class="boot-count display num" hidden>×<b>0</b></div>
+        <div class="boot-bar" aria-hidden="true"><i></i></div>
+        <p class="boot-tip" data-i18n="boot.tip">Tap the rock to warm up while the mine loads</p>
+      </div>
+
+      <header class="hud-leading" aria-label="Mining status" data-i18n-aria-label="html.miningStatus">
+        <div class="hud-top">
+          <div class="gold-pill">
+            <span data-icon="gold"></span>
+            <div class="gold-meta">
+              <div id="hud-gold" class="display num">0</div>
+              <div id="hud-gps" class="display num" data-i18n="html.0S">+0/s</div>
+            </div>
+          </div>
+          <div class="currency-stack">
+            <button class="currency-chip tone-purple toy-button" type="button" data-action="jump-tab" data-tab="research" title="Active and pending fossils" data-i18n-title="html.activeAndPendingFossils">
+              <span data-icon="fossil" data-size="24"></span>
+              <span class="currency-values"><span id="fossil-val" class="num">0</span><span id="fossil-pending" class="num" hidden></span></span>
+            </button>
+            <button class="currency-chip tone-cyan toy-button" type="button" data-action="jump-tab" data-tab="research" title="Diamonds" data-i18n-title="currency.diamonds">
+              <span data-icon="diamond" data-size="24"></span><span id="diamond-val" class="num">0</span>
+            </button>
+            <div id="hud-crystals" class="currency-chip crystal-chip display" title="Crystals" data-i18n-title="currency.crystals" hidden>
+              <span data-icon="crystal" data-size="24"></span><span id="crystal-val" class="num">0</span>
+            </div>
+          </div>
+        </div>
+        <div class="hud-strip">
+          <div id="depth-card" class="depth-card" data-layer="NORMAL">
+            <div class="depth-heading">
+              <span id="hud-depth-label" class="depth-label" title="Layer 1"><span data-icon="milestone_depth" data-size="24"></span><strong id="hud-depth" class="display num">1</strong></span>
+              <span id="hud-hardness" class="chip num" title="Hardness 1"><span data-icon="pickaxe_1" data-size="24"></span><span id="hud-hardness-val">1</span></span>
+            </div>
+            <div id="hud-stratum" class="stratum-name" data-i18n="region.blue_loam.roots_1.name">Rootsoil</div>
+            <div id="hud-depth-progress" class="depth-progress">
+              <div class="progress" aria-hidden="true"><div id="hud-layer-bar" class="progress-fill"></div></div>
+              <span id="hud-layer-rem" class="num" title="Blocks left" data-i18n-title="html.blocksLeft" data-i18n="html.100Left">100 left</span>
+            </div>
+            <div id="hud-mode" class="mode-strip" hidden></div>
+            <div id="hud-boss" hidden>
+              <div class="boss-portrait" data-ref="portrait">
+                <span class="boss-avatar" data-ref="avatar"></span>
+                <span class="boss-seconds num" data-ref="seconds"></span>
+              </div>
+              <div class="boss-vitals">
+                <strong class="boss-name display" data-ref="name"></strong>
+                <span class="boss-kind chip" data-ref="kind" hidden data-i18n="html.regionBoss">Region boss</span>
+                <div class="boss-health progress" role="progressbar" aria-label="Boss health" data-i18n-aria-label="html.bossHealth" data-ref="health">
+                  <div class="boss-health-trail" data-ref="trail"></div>
+                  <div class="boss-health-fill" data-ref="fill"></div>
+                </div>
+                <span class="boss-fails num" data-ref="fails" hidden></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="hud-buffs" class="buff-stack">
+          <div id="buff-damage" class="buff chip" title="Damage boost" data-i18n-title="html.damageBoost" hidden><span data-icon="boost_iron_ration" data-size="24"></span><span class="num"></span></div>
+          <div id="buff-gold" class="buff chip" title="Gold boost" data-i18n-title="html.goldBoost" hidden><span data-icon="boost_amber_ration" data-size="24"></span><span class="num"></span></div>
+        </div>
+      </header>
+
+      <nav id="tools-right-rail" class="right-rail" aria-label="Tools and skills" data-i18n-aria-label="html.toolsAndSkills">
+        <div id="rail-tools" class="rail-tools">
+          <button class="tool-button toy-button tone-blue" type="button" data-action="camera" aria-label="Change camera" data-i18n-aria-label="hud.camera" title="Change camera" data-i18n-title="hud.camera">
+            <span data-icon="tool_camera" data-size="24"></span>
+          </button>
+          <button id="btn-mute-toggle" class="tool-button toy-button tone-blue" type="button" data-action="mute" aria-label="Mute" data-i18n-aria-label="settings.mute" title="Sound" data-i18n-title="html.sound">
+            <span data-icon="tool_sound_on" data-size="24"></span>
+          </button>
+          <button id="btn-quick-menu" class="tool-button toy-button tone-gold" type="button" data-action="settings" aria-haspopup="dialog" aria-controls="quick-popover" aria-expanded="false" aria-label="Settings" data-i18n-aria-label="settings.label" title="Settings" data-i18n-title="settings.label">
+            <span data-icon="tool_settings" data-size="24"></span>
+          </button>
+        </div>
+        <div id="skill-space" class="skill-space">
+          <div id="skills-float" class="skills-float" role="group" aria-label="Active skills" data-i18n-aria-label="html.activeSkills"></div>
+        </div>
+      </nav>
+
+      <div id="hud-notices" class="hud-notices">
+        <div id="boss-warning">
+          <div class="boss-telegraph" data-ref="telegraph" hidden>
+            <strong data-ref="warning" role="status"></strong>
+            <span class="boss-core-hits" data-ref="hits" role="img" data-count="0" aria-label="Core hits 0/3" data-i18n-aria-label="html.coreHits03">
+              <i></i><i></i><i></i>
+            </span>
+          </div>
+          <strong class="boss-interrupt display" data-ref="interrupt" role="status" hidden data-i18n="html.interrupt">Interrupt!</strong>
+        </div>
+        <div id="boss-feedback" class="boss-feedback" aria-live="polite" hidden></div>
+        <div id="toast-container" aria-live="polite"></div>
+        <div id="stratum-banner" role="status" hidden></div>
+      </div>
+      <div id="hud-fever" hidden>
+        <div class="fever-meter" data-ref="meter" role="meter" aria-label="Fever meter" data-i18n-aria-label="html.feverMeter" aria-valuemin="0" aria-valuemax="100">
+          <div class="fever-fill" aria-hidden="true"></div>
+          <span data-icon="fever" data-size="32"></span>
+          <span class="fever-value num" data-ref="value"></span>
+          <span class="fever-label display" data-ref="label"></span>
+        </div>
+        <button class="fever-ignite toy-button tone-red" type="button" data-action="ignite-fever" data-ref="ignite" hidden>
+          <span data-icon="fever" data-size="32"></span><span data-i18n="fever.ignite">Ignite</span>
+        </button>
+        <div id="fever-flash" class="fever-flash display" role="status" hidden data-i18n="html.fever">Fever!</div>
+      </div>
+      <p id="tap-hint" class="tap-hint display" role="status"><span data-icon="pickaxe_0" data-size="24"></span><span data-i18n="html.tapOrHoldABlockToDig">Tap blocks to dig</span></p>
+
+      <section id="drawer" class="drawer" aria-labelledby="drawer-title" aria-hidden="true" inert>
+        <header class="panel-head">
+          <h2 id="drawer-title" class="display"></h2>
+          <button class="toy-button tone-red close-button" type="button" data-action="close-drawer" aria-label="Close drawer" data-i18n-aria-label="html.closeDrawer">×</button>
+        </header>
+        <div id="drawer-body" class="drawer-body"></div>
+      </section>
+
+      <nav id="bottom-nav" class="bottom-nav" aria-label="Game menu" data-i18n-aria-label="html.gameMenu">
+        <button class="nav-tab toy-button tone-tab" type="button" data-action="tab" data-tab="crew" aria-controls="drawer" aria-expanded="false">
+          <span data-icon="tab_crew" data-size="24"></span><span data-i18n="tab.crew">Crew</span><span class="nav-badge" aria-label="New content" data-i18n-aria-label="html.newContent" hidden></span>
+        </button>
+        <button class="nav-tab toy-button tone-tab" type="button" data-action="tab" data-tab="forge" aria-controls="drawer" aria-expanded="false">
+          <span data-icon="tab_forge" data-size="24"></span><span data-i18n="tab.forge">Forge</span><span class="nav-badge" aria-label="New content" data-i18n-aria-label="html.newContent" hidden></span>
+        </button>
+        <button class="nav-tab toy-button tone-tab" type="button" data-action="tab" data-tab="research" aria-controls="drawer" aria-expanded="false">
+          <span data-icon="tab_research" data-size="24"></span><span data-i18n="tab.research">Research</span><span class="nav-badge" aria-label="New content" data-i18n-aria-label="html.newContent" hidden></span><span id="nav-research-timer" class="nav-timer num" hidden></span>
+        </button>
+        <button class="nav-tab toy-button tone-tab" type="button" data-action="tab" data-tab="codex" aria-controls="drawer" aria-expanded="false">
+          <span data-icon="tab_codex" data-size="24"></span><span data-i18n="tab.codex">Codex</span><span class="nav-badge" aria-label="New content" data-i18n-aria-label="html.newContent" hidden></span>
+        </button>
+        <button class="nav-tab toy-button tone-tab" type="button" data-action="tab" data-tab="missions" aria-controls="drawer" aria-expanded="false">
+          <span data-icon="tab_missions" data-size="24"></span><span data-i18n="tab.missions">Tasks</span><span class="nav-badge" aria-label="New content" data-i18n-aria-label="html.newContent" hidden></span>
+        </button>
+        <button class="nav-tab toy-button tone-tab" type="button" data-action="tab" data-tab="rank" aria-controls="drawer" aria-expanded="false">
+          <span data-icon="tab_rank" data-size="24"></span><span data-i18n="tab.rank">Ranks</span><span class="nav-badge" aria-label="New content" data-i18n-aria-label="html.newContent" hidden></span>
+        </button>
+      </nav>
+      <section id="visit-bar" class="visit-bar" aria-label="Mine visit" data-i18n-aria-label="html.mineVisit" hidden>
+        <div class="visit-head">
+          <span class="visit-avatar" data-ref="avatar"></span>
+          <div class="visit-meta">
+            <strong class="display" data-ref="name"></strong>
+            <small data-ref="where"></small>
+          </div>
+          <span class="chip" data-ref="tag"></span>
+        </div>
+        <div class="visit-crew" data-ref="crew"></div>
+        <div class="visit-actions">
+          <button class="toy-button tone-blue" type="button" data-action="visit-home"><span data-icon="act_visit" data-size="24"></span><span data-i18n="html.goHome">Go home</span></button>
+          <button class="toy-button tone-gold visit-collect" type="button" data-action="visit-collect" data-ref="collect"></button>
+        </div>
+        <p class="visit-quota num" data-ref="quota"></p>
+      </section>
+
+      <section id="quick-popover" class="popover" role="dialog" aria-labelledby="quick-title" hidden></section>
+
+      <div id="modal-overlay" class="modal-overlay" hidden>
+        <section id="modal-chest" class="modal-card" role="dialog" aria-modal="true" aria-labelledby="chest-title" hidden>
+          <header class="panel-head">
+            <h2 id="chest-title" class="display"><span data-icon="chest"></span><span data-i18n="html.supplyCrate">Supply crate</span></h2>
+            <button class="toy-button tone-red close-button" type="button" data-action="close-modal" aria-label="Close" data-i18n-aria-label="action.close">×</button>
+          </header>
+          <div id="chest-options" class="modal-body chest-options"></div>
+        </section>
+        <section id="modal-offline" class="modal-card" role="dialog" aria-modal="true" aria-labelledby="offline-title" hidden>
+          <header class="panel-head">
+            <h2 id="offline-title" class="display"><span data-icon="tool_stats"></span><span data-i18n="html.offlineReport">Offline report</span></h2>
+            <button class="toy-button tone-red close-button" type="button" data-action="close-modal" aria-label="Close" data-i18n-aria-label="action.close">×</button>
+          </header>
+          <div class="modal-body">
+            <p id="offline-time-text"></p>
+            <dl class="stat-list">
+              <div><dt data-i18n="html.offlineRate">Offline rate</dt><dd id="offline-eff-val" class="num"></dd></div>
+              <div><dt data-i18n="html.digProgress">Dig progress</dt><dd id="offline-depth-val" class="num"></dd></div>
+              <div><dt data-i18n="html.goldEarned">Gold earned</dt><dd id="offline-gold-val" class="num"></dd></div>
+            </dl>
+            <p id="offline-compare-text" class="muted"></p>
+            <button class="toy-button tone-gold wide-button" type="button" data-action="claim-offline" data-i18n="html.collectEarnings">Collect earnings</button>
+          </div>
+        </section>
+        <section id="modal-result" class="modal-card result-card" role="dialog" aria-modal="true" aria-labelledby="result-title" hidden>
+          <header class="panel-head">
+            <h2 id="result-title" class="display"></h2>
+            <button class="toy-button tone-red close-button" type="button" data-action="close-modal" aria-label="Close" data-i18n-aria-label="action.close">×</button>
+          </header>
+          <div class="modal-body">
+            <div id="result-art" class="result-art"></div>
+            <div id="result-body"></div>
+            <button id="result-ok" class="toy-button tone-gold wide-button" type="button" data-action="close-modal" data-i18n="action.ok">OK</button>
+          </div>
+        </section>
+        <section id="modal-confirm" class="modal-card" role="dialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-desc" hidden>
+          <header class="panel-head">
+            <h2 id="confirm-title" class="display"></h2>
+            <button class="toy-button tone-red close-button" type="button" data-action="close-modal" aria-label="Close" data-i18n-aria-label="action.close">×</button>
+          </header>
+          <div class="modal-body">
+            <p id="confirm-desc"></p>
+            <div class="confirm-actions">
+              <button class="toy-button tone-blue" type="button" data-action="close-modal" data-i18n="html.cancel">Cancel</button>
+              <button id="btn-confirm-ok" class="toy-button tone-red" type="button" data-action="confirm"></button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <script src="./interface.js"></script>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>

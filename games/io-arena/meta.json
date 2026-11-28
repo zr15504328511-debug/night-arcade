@@ -1,0 +1,10 @@
+{
+  "slug": "io-arena",
+  "title": "Epoch Arena",
+  "titleZh": "进化竞技场",
+  "blurb": "从一颗小细胞出发，和三个电脑对手争食、抢水塘、圈地并驾驶坦克。",
+  "genre": "动作",
+  "orientation": "portrait",
+  "controls": "滑动挖开石碑，按提示拖动角色、松手弹跳或圈地，坦克会自动开火。",
+  "status": "playable"
+}

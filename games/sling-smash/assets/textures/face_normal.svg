@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="#1b1d2e" stroke="#1b1d2e" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title">
+  <title id="title">Normal</title>
+  <path d="M57 72q15-10 30-3m82 0q15-7 30 3" fill="none" stroke-width="10" />
+  <ellipse cx="75" cy="106" rx="15" ry="22" />
+  <ellipse cx="181" cy="106" rx="15" ry="22" />
+  <circle cx="70" cy="99" r="5" fill="#fff" />
+  <circle cx="176" cy="99" r="5" fill="#fff" />
+  <path d="M83 159q45 42 90 0" fill="none" stroke-width="13" />
+</svg>

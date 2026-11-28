@@ -1,0 +1,10 @@
+{
+  "slug": "poop-hero",
+  "title": "Poop Hero",
+  "titleZh": "大便超人",
+  "blurb": "在小星球上吸饱便便当燃料，喷射升空躲开障碍，瞄准靶心降落。",
+  "genre": "动作",
+  "orientation": "portrait",
+  "controls": "用摇杆或 WASD 移动，Shift 冲刺；蓄满一半后按空格起飞，空中按住空格喷射。",
+  "status": "playable"
+}

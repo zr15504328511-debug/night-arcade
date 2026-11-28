@@ -1,0 +1,10 @@
+{
+  "slug": "mushroom-camera",
+  "title": "Mushroom Camera",
+  "titleZh": "蘑菇相机",
+  "blurb": "转动蘑菇相机的随机滤镜，拖动取景画面改变效果并拍下照片。",
+  "genre": "体验",
+  "orientation": "portrait",
+  "controls": "点交叉箭头换滤镜，拖动取景器调整效果，按蘑菇快门拍照。",
+  "status": "playable"
+}

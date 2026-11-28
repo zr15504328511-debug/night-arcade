@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="#1b1d2e" stroke="#1b1d2e" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title">
+  <title id="title">Surprised in Flight</title>
+  <path d="M51 65q21-21 43-2m68 0q22-19 43 2" fill="none" stroke-width="11" />
+  <ellipse cx="74" cy="108" rx="24" ry="31" />
+  <ellipse cx="182" cy="108" rx="24" ry="31" />
+  <ellipse cx="67" cy="99" rx="8" ry="11" fill="#fff" />
+  <ellipse cx="175" cy="99" rx="8" ry="11" fill="#fff" />
+  <ellipse cx="128" cy="184" rx="23" ry="29" />
+  <ellipse cx="120" cy="173" rx="5" ry="7" fill="#fff" />
+</svg>

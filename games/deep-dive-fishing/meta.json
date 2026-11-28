@@ -1,0 +1,10 @@
+{
+  "slug": "deep-dive-fishing",
+  "title": "Deep Dive Fishing",
+  "titleZh": "潜水捞鱼",
+  "blurb": "训练肺活量后跃入海中，追着鱼群下潜，再把收获带回甲板鱼缸。",
+  "genre": "休闲",
+  "orientation": "portrait",
+  "controls": "点击 Train 训练、Dive 下潜，用摇杆或方向键追鱼，点击 Surface 上浮。",
+  "status": "playable"
+}

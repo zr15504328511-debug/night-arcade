@@ -1,0 +1,10 @@
+{
+  "slug": "claw-machine",
+  "title": "Claw Machine",
+  "titleZh": "绒偶抓抓机",
+  "blurb": "左右移动抓爪对准绒偶，摇晃机箱翻出底层玩偶，集齐七种小动物。",
+  "genre": "休闲",
+  "orientation": "portrait",
+  "controls": "按左右箭头移动，点 GRAB 或按空格抓取，点 SHAKE 或按 S 摇晃。",
+  "status": "playable"
+}

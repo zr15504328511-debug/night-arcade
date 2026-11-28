@@ -1,0 +1,10 @@
+{
+  "slug": "sky-rush",
+  "title": "Sky Rush",
+  "titleZh": "火箭冲天",
+  "blurb": "把火箭推上发射台，空中加速采集材料，落地升级引擎挑战更高纪录。",
+  "genre": "模拟",
+  "orientation": "portrait",
+  "controls": "用摇杆或 WASD 把火箭推上发射台，飞行时左右移向收集物，点加速或按空格冲刺。",
+  "status": "playable"
+}

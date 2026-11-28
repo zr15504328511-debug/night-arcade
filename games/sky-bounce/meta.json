@@ -1,0 +1,10 @@
+{
+  "slug": "sky-bounce",
+  "title": "Sky Bounce",
+  "titleZh": "蹦床上天",
+  "blurb": "踩着蹦床越弹越高，在空中翻滚接金币，升级弹力跃上更高的中转床。",
+  "genre": "休闲",
+  "orientation": "portrait",
+  "controls": "左右滑动或按 A、D 调整落点，按住特技按钮或数字 1 翻滚，落床前松开。",
+  "status": "playable"
+}

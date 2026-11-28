@@ -1,0 +1,10 @@
+{
+  "slug": "pinball-3d",
+  "title": "Orbit Pinball",
+  "titleZh": "轨道弹球",
+  "blurb": "拉动发射杆，让钢珠撞上太空球台的弹柱，再用双挡板救球刷分。",
+  "genre": "动作",
+  "orientation": "portrait",
+  "controls": "按住台面或空格蓄力，松开发球；点左右半屏或方向键挥动挡板。",
+  "status": "playable"
+}

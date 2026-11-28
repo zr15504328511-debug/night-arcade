@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>Sky Rush</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./game.js" defer></script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+  <div id="speed"></div><div id="vig"></div><div id="dvig"></div>
+  <div id="labels"></div>
+  <div id="hud">
+    
+    <div class="tl">
+      <div class="chip tier" id="tierc"><span class="rk"><svg viewBox="0 0 24 24"><path d="M6 5H3v1.5A4.5 4.5 0 0 0 7.5 11M18 5h3v1.5a4.5 4.5 0 0 1-4.5 4.5" fill="none" stroke="#b86e00" stroke-width="2"/><path d="M6 3h12v5a6 6 0 0 1-12 0z" fill="#fff3b0"/><path d="M6 3h12v5a6 6 0 0 1-6 6V3z" fill="#ffc531"/><rect x="10.5" y="13.5" width="3" height="3.5" fill="#d48a00"/><rect x="7" y="17" width="10" height="3.5" rx="1.2" fill="#b86e00"/></svg><span id="rank">#8</span></span><span class="ti" id="tiern">T1</span><span class="tvn" id="tierv">Box Rocket</span>
+        <span class="lv e"><svg viewBox="0 0 24 24"><path d="M12 2c1 3.6 5.5 5.6 5.5 10.5a5.5 5.5 0 0 1-11 0c0-2.6 1.6-4.3 2.7-5.3.3 1.7 1.1 2.6 2.1 3C10.9 8 11 5 12 2z" fill="#ff7a2a"/><path d="M12 11.2c.7 1.4 2.2 2.3 2.2 4.2a2.2 2.2 0 0 1-4.4 0c0-1.3.8-2 1.3-2.6z" fill="#ffe14a"/></svg><span id="lve">0</span></span><span class="lv b"><svg viewBox="0 0 24 24"><path d="M5 12.5l7-7 7 7" fill="none" stroke="#2ef2ff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 19.5l7-7 7 7" fill="none" stroke="#8ff8ff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/></svg><span id="lvb">0</span></span><span class="lv m"><svg viewBox="0 0 24 24"><path d="M4 3h5v9a3 3 0 0 0 6 0V3h5v9a8 8 0 0 1-16 0z" fill="#ff4d6d"/><path d="M4 3h5v3.5H4zM15 3h5v3.5h-5z" fill="#e9eef6"/><path d="M6 14a6 6 0 0 0 4 4.5" fill="none" stroke="#ffb3c2" stroke-width="1.4" stroke-linecap="round"/></svg><span id="lvm">0</span></span></div>
+      <div class="chip" id="coins"><span class="ci"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="10" fill="#b86e00"/><circle cx="12" cy="11.5" r="10" fill="#ffc531"/><circle cx="12" cy="11.5" r="7" fill="none" stroke="#fff0a0" stroke-width="1.6"/><path d="M12 6.8l1.4 2.9 3.2.4-2.3 2.2.6 3.2L12 14l-2.9 1.5.6-3.2-2.3-2.2 3.2-.4z" fill="#fff6c8"/><ellipse cx="8" cy="6.5" rx="3" ry="1.4" fill="#fff" opacity=".55" transform="rotate(-30 8 6.5)"/></svg></span><span id="coinv">0</span></div>
+      <div class="chip" id="dalt"><span style="color:#8be9ff">↓</span><span id="daltv">0 m</span></div>
+      <button class="chip dexb" id="dexb" aria-label="Rocket dex"><span class="ri"><svg viewBox="0 0 24 24"><path d="M10 17h4l-2 5z" fill="#ffb347"/><path d="M12 2c3.2 2.2 5 6 5 10l-1.6 4H8.6L7 12c0-4 1.8-7.8 5-10z" fill="#f4f6fa"/><path d="M7.2 11.5L4 15.5l3.6 1zM16.8 11.5l3.2 4-3.6 1z" fill="#ff6b3d"/><circle cx="12" cy="9" r="2.3" fill="#2ef2ff" stroke="#1b2440" stroke-width="1"/></svg></span><span class="dl">DEX</span><span id="dexv">1/16</span><i id="dexnew"></i></button>
+      <button class="chip" id="mute" aria-label="Sound"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="#fff"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></button>
+    </div>
+    <div id="alt"><div class="v" id="altv">0 m</div><div class="n" id="altn">Skyscraper</div><div id="fuel"><i id="fuelv"></i></div></div>
+    <div id="zonehud"></div>
+    <div id="draft"><span class="dr-i">⇈</span><span class="dr-t">SLIPSTREAM</span><b id="drm">×1.5</b><span id="drw"></span></div>
+    <div id="stick"><div id="knob"></div></div>
+    <button type="button" id="boost" aria-label="Boost"><svg viewBox="0 0 92 92"><circle cx="46" cy="46" r="43" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="5" stroke-linecap="round" id="cdring" stroke-dasharray="270" stroke-dashoffset="0"/></svg>BOOST</button>
+    <div id="shop"><div class="sh-h"><span class="sh-t">SUIT SHOP</span><span class="sh-s">Walk away to close</span></div>
+      <div class="sc-row" id="scrow"></div>
+      <div class="sh-i"><div><div class="sh-n" id="shn">Rookie</div><div class="sh-b" id="shb">Starter look</div></div><button class="buy" id="shbuy">EQUIPPED</button></div></div>
+    <div id="track"><div class="tk-glass" id="tkglass"></div><div class="tk-goal"></div><div class="tk-rail"><div id="tksegs"></div><div class="tk-fill" id="tkfill"></div><div class="tk-lock" id="tklock"></div></div>
+      <div id="tkticks"></div><div class="tk-best" id="tkbest"><i>BEST</i></div><div class="tk-bar" id="tkbar"><i>🔒</i></div><div id="tkmk"></div></div>
+    <div id="dex"><div class="dx-h"><div><div class="sh-t">ROCKET DEX</div><div class="dx-s" id="dxsum"></div></div><button class="dx-x" id="dxx" aria-label="Close">✕</button></div>
+      <div class="dx-grid" id="dxgrid"></div></div>
+    <div id="count"></div>
+    <div id="banner"><div class="t" id="bt"></div><div class="s" id="bs"></div></div>
+    <div id="toast"></div>
+    <svg id="hand" viewBox="0 0 48 48"><path d="M18 44c-3-3-9-10-11-14-1-2 0-4 2-4 1.5 0 2.6 1 3.5 2.2L15 31V9a3 3 0 0 1 6 0v12a3 3 0 0 1 6 0v2a3 3 0 0 1 6 0v2a3 3 0 0 1 6 0v9c0 5-2 8-4 10z" fill="#fff" stroke="#2a3a66" stroke-width="2.2" stroke-linejoin="round"/></svg>
+  </div>
+  <div id="flash"></div>
+</div>
+</body>
+</html>
